@@ -8,8 +8,8 @@ const mainBody = {
   firstName: "Supawich",
   lastName: "Sriviboonruttana",
   nickname: "RYU",
-  title: "Frontend Developer",
-  bio: "Frontend Developer specializing in React, Next.js, and TypeScript. Accelerating delivery through AI-assisted workflows and experienced in collaborating with backend teams (Spring Boot, Supabase, PostgreSQL).",
+  title: "Frontend Developer & IT Support",
+  bio: "Frontend Developer specializing in React, Next.js, and TypeScript with AI-assisted workflows and backend collaboration (Spring Boot, Supabase, PostgreSQL). Skilled in IT Support & Helpdesk, including PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration.",
   icons: [
     {
       name: "GitHub",
@@ -29,7 +29,7 @@ const about = {
   heading: "About Me",
   imageLink: new URL("./supawich_profile.webp", import.meta.url).href,
   message:
-    "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile interfaces with React, Next.js, React Native, and TypeScript.\n\nI actively leverage AI-assisted tools to accelerate delivery, using my solid frontend foundation to architect solutions and engineer precise prompts. Combined with hands-on experience collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure clean REST API integration and seamless full-cycle execution.",
+    "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile applications with React, Next.js, TypeScript, and React Native.\n\nI actively integrate AI-assisted workflows to accelerate delivery, leveraging solid engineering fundamentals to architect solutions and engineer precise prompts. Experienced in collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure seamless REST API integration and reliable execution.\n\nAdditionally, I bring practical IT Support & Helpdesk experience along with foundational hardware knowledge—ranging from PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration to basic server administration for the company I previously worked at—giving me a well-rounded understanding of both user-facing applications and IT infrastructure.",
   resume: null, // Temporarily disabled while updating
   transcript: new URL("./transcript.pdf", import.meta.url).href,
 };
@@ -47,7 +47,7 @@ const getInTouch = {
   show: true,
   heading: "Get in Touch",
   message:
-    "Currently open to Frontend Developer roles and exciting web projects! Ready to bring high-performance, intuitive user interfaces to life. Feel free to reach out directly via email.",
+    "Currently open to Frontend Developer and IT Support & Helpdesk roles, as well as exciting web projects! Feel free to reach out directly via email.",
   email: "supawich.contact@gmail.com",
   location: "จันทบุรี, ประเทศไทย",
   socials: [
@@ -105,8 +105,8 @@ const experiences = {
       role: "Frontend Developer",
       company: "Laconic Cloud ERP",
       companylogo: new URL('../assets/img/laconic_fed.png', import.meta.url).href,
-      date: "May 2024 – Mar 2026",
-      duration: "1 yr 11 mos",
+      date: "May 2024 – Feb 2026",
+      duration: "1 yr 10 mos",
       type: "Full-time · On-site",
       location: "Chanthaburi, Thailand",
       description: "Developed and maintained enterprise Cloud ERP frontends using JSP and React for internal projects like PMS and ERP (New TechStack). Designed and built responsive, user-friendly UIs and collaborated with the backend team on API integrations and Oracle PL/SQL database queries.",
@@ -146,7 +146,7 @@ const ryuprojects = {
       highlights: [
         "โครงสร้างระบบ — สร้างด้วย Next.js และ Static Export บน Cloudflare Edge ความเร็ว LCP ~172ms",
         "การจัดการเนื้อหา — เชื่อมต่อ Contentful CMS รองรับระบบ 2 ภาษา (ไทยและอังกฤษ)",
-        "ประสิทธิภาพ — คะแนนการทดสอบ Lighthouse Desktop 98 พร้อม Accessibility และ SEO เต็ม 100"
+        "ประสิทธิภาพ — คะแนนการทดสอบ Lighthouse Desktop 95 พร้อม Accessibility และ SEO เต็ม 100"
       ],
       url: "https://chprolling.com",
     },

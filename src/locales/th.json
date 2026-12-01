@@ -9,23 +9,22 @@
     "resume": "เรซูเม่"
   },
   "hero": {
-    "title": "Frontend Developer",
-    "bio": "มุ่งเน้นการพัฒนา Frontend ด้วย React, Next.js และ TypeScript ผสานเวิร์กโฟลว์ AI ช่วยเพิ่มความเร็วในการพัฒนา พร้อมประสบการณ์ทำงานร่วมกับทีม Backend (Spring Boot, Supabase, PostgreSQL)",
+    "title": "Frontend Developer & IT Support",
+    "bio": "มุ่งเน้นการพัฒนา Frontend ด้วย React, Next.js และ TypeScript ผสานเวิร์กโฟลว์ AI ช่วยเพิ่มความเร็ว พร้อมประสบการณ์ร่วมงานกับทีม Backend (Spring Boot, Supabase, PostgreSQL) และมีทักษะ IT Support & Helpdesk ในการดูแลซ่อมบำรุง ติดตั้ง Windows Server และตั้งค่าระบบ Virtual Machine (VM)",
     "downloadCv": "ดาวน์โหลด CV",
     "contactMe": "ติดต่อฉัน"
   },
   "about": {
     "title": "เกี่ยวกับฉัน",
     "badge": "ประวัติ",
-    "message": "สวัสดีครับ ผมชื่อ ศุภวิชญ์ (ริว) สำเร็จการศึกษาจากมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ สาขาเทคโนโลยีคอมพิวเตอร์อิเล็กทรอนิกส์\n\nผมมุ่งเน้นการพัฒนาฝั่ง Frontend เป็นหลัก เชี่ยวชาญการสร้างเว็บและแอปพลิเคชันด้วย React, Next.js, React Native และ TypeScript โดยให้ความสำคัญกับประสิทธิภาพ (Performance) และการออกแบบที่รองรับทุกขนาดหน้าจอ (Responsive Design)\n\nผมนำเครื่องมือ AI มาช่วยเพิ่มความเร็วในการทำงาน โดยอาศัยพื้นฐานด้าน Frontend ในการวางโครงสร้างและเขียน Prompt ได้อย่างแม่นยำ พร้อมทั้งมีประสบการณ์ทำงานร่วมกับทีม Backend (Spring Boot, Supabase, PostgreSQL) จึงเข้าใจโครงสร้าง REST APIs และประสานงานเชื่อมต่อระบบได้อย่างราบรื่นและมีประสิทธิภาพครับ",
+    "message": "สวัสดีครับ ผมชื่อ ศุภวิชญ์ (ริว) สำเร็จการศึกษาจากมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ สาขาเทคโนโลยีคอมพิวเตอร์อิเล็กทรอนิกส์\n\nผมมุ่งเน้นการพัฒนาฝั่ง Frontend เป็นหลัก ถนัดการพัฒนา Web & Mobile Application ด้วย React, Next.js, TypeScript และ React Native โดยให้ความสำคัญกับประสิทธิภาพ (Performance) และการออกแบบที่รองรับทุกขนาดหน้าจอ (Responsive Design)\n\nผมนำเครื่องมือ AI มาช่วยเพิ่มความเร็วในการทำงาน โดยอาศัยพื้นฐานโค้ดที่แม่นยำในการวางโครงสร้างและเขียน Prompt พร้อมทั้งมีประสบการณ์ทำงานร่วมกับทีม Backend (Spring Boot, Supabase, PostgreSQL) จึงเข้าใจโครงสร้าง REST APIs และประสานงานเชื่อมต่อระบบได้อย่างราบรื่น\n\nนอกจากนี้ ผมยังมีทักษะด้าน IT Support & Helpdesk และความรู้ด้านฮาร์ดแวร์พื้นฐาน ทั้งการดูแลซ่อมบำรุงคอมพิวเตอร์ การติดตั้ง Windows Server การ Setup ระบบ Virtual Machine (VM) รวมถึงเคยช่วยดูแลระบบเซิร์ฟเวอร์เบื้องต้นให้กับบริษัทที่เคยทำงาน ทำให้เข้าใจภาพรวมทั้งฝั่ง User-Facing Application และ IT Infrastructure ครับ",
     "tags": {
       "kmutnb": "KMUTNB '26",
       "location": "จันทบุรี, ประเทศไทย",
       "frontendDev": "Frontend Developer",
+      "itSupport": "IT Support & Helpdesk",
       "aiWorkflow": "AI-Assisted Dev",
-      "uiUx": "UI / UX Design",
-      "photography": "การถ่ายภาพ",
-      "mediaEditing": "ตัดต่อสื่อมัลติมีเดีย"
+      "uiUx": "UI / UX Design"
     }
   },
   "skills": {
@@ -42,8 +41,8 @@
       {
         "role": "Frontend Developer",
         "company": "Laconic Cloud ERP",
-        "date": "พ.ค. 2024 – มี.ค. 2026",
-        "duration": "1 ปี 11 เดือน",
+        "date": "พ.ค. 2024 – ก.พ. 2026",
+        "duration": "1 ปี 10 เดือน",
         "type": "เต็มเวลา · ในสถานที่",
         "location": "จันทบุรี, ประเทศไทย",
         "description": "พัฒนาและดูแลส่วนติดต่อผู้ใช้ (Frontend) ของระบบ Cloud ERP ด้วย JSP และร่วมพัฒนาโปรเจกต์ภายในองค์กรด้วย React เช่น ระบบ PMS และ ERP เวอร์ชันใหม่ ออกแบบหน้าจอแบบ Responsive พร้อมประสานงานกับทีม Backend ในการเชื่อมต่อ API และร่วมจัดการฐานข้อมูล Oracle PL/SQL"
@@ -107,7 +106,7 @@
         "highlights": [
           "โครงสร้างระบบ — สร้างด้วย Next.js และ Static Export บน Cloudflare Edge ความเร็ว LCP ~172ms",
           "การจัดการเนื้อหา — เชื่อมต่อ Contentful CMS รองรับระบบ 2 ภาษา (ไทยและอังกฤษ)",
-          "ประสิทธิภาพ — คะแนนการทดสอบ Lighthouse Desktop 98 พร้อม Accessibility และ SEO เต็ม 100"
+          "ประสิทธิภาพ — คะแนนการทดสอบ Lighthouse Desktop 95 พร้อม Accessibility และ SEO เต็ม 100"
         ]
       },
       {
@@ -141,7 +140,7 @@
     "headline": "พร้อมร่วมงานและพูดคุย",
     "headlineAccent": "แลกเปลี่ยน",
     "headlineEnd": "ได้เสมอครับ",
-    "message": "เปิดรับโอกาสในการร่วมงานตำแหน่ง Frontend Developer รวมถึงการแลกเปลี่ยนพูดคุยเกี่ยวกับโปรเจกต์ใหม่ๆ สามารถติดต่อสอบถามรายละเอียดเพิ่มเติมได้ทางอีเมลครับ",
+    "message": "เปิดรับโอกาสในการร่วมงานตำแหน่ง Frontend Developer และ IT Support & Helpdesk รวมถึงการแลกเปลี่ยนพูดคุยเกี่ยวกับโปรเจกต์ใหม่ๆ สามารถติดต่อสอบถามรายละเอียดเพิ่มเติมได้ทางอีเมลครับ",
     "timeLabel": "จันทบุรี, ประเทศไทย",
     "emailLabel": "อีเมล",
     "phoneLabel": "โทรศัพท์",

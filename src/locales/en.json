@@ -9,23 +9,22 @@
     "resume": "Resume"
   },
   "hero": {
-    "title": "Frontend Developer",
-    "bio": "Frontend Developer specializing in React, Next.js, and TypeScript. Accelerating delivery through AI-assisted workflows and experienced in collaborating with backend teams (Spring Boot, Supabase, PostgreSQL).",
+    "title": "Frontend Developer & IT Support",
+    "bio": "Frontend Developer specializing in React, Next.js, and TypeScript with AI-assisted workflows and backend collaboration (Spring Boot, Supabase, PostgreSQL). Skilled in IT Support & Helpdesk, including PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration.",
     "downloadCv": "Download CV",
     "contactMe": "Contact Me"
   },
   "about": {
     "title": "About Me",
     "badge": "Background",
-    "message": "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile interfaces with React, Next.js, React Native, and TypeScript.\n\nI actively leverage AI-assisted tools to accelerate delivery, using my solid frontend foundation to architect solutions and engineer precise prompts. Combined with hands-on experience collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure clean REST API integration and seamless full-cycle execution.",
+    "message": "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile applications with React, Next.js, TypeScript, and React Native.\n\nI actively integrate AI-assisted workflows to accelerate delivery, leveraging solid engineering fundamentals to architect solutions and engineer precise prompts. Experienced in collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure seamless REST API integration and reliable execution.\n\nAdditionally, I bring practical IT Support & Helpdesk experience along with foundational hardware knowledge—ranging from PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration to basic server administration for the company I previously worked at—giving me a well-rounded understanding of both user-facing applications and IT infrastructure.",
     "tags": {
       "kmutnb": "KMUTNB '26",
       "location": "Chanthaburi, Thailand",
       "frontendDev": "Frontend Developer",
+      "itSupport": "IT Support & Helpdesk",
       "aiWorkflow": "AI-Assisted Dev",
-      "uiUx": "UI / UX Design",
-      "photography": "Photography",
-      "mediaEditing": "Media & Video Editing"
+      "uiUx": "UI / UX Design"
     }
   },
   "skills": {
@@ -42,8 +41,8 @@
       {
         "role": "Frontend Developer",
         "company": "Laconic Cloud ERP",
-        "date": "May 2024 – Mar 2026",
-        "duration": "1 yr 11 mos",
+        "date": "May 2024 – Feb 2026",
+        "duration": "1 yr 10 mos",
         "type": "Full-time · On-site",
         "location": "Chanthaburi, Thailand",
         "description": "Developed and maintained enterprise Cloud ERP frontends using JSP and React for internal projects like PMS and ERP (New TechStack). Designed and built responsive, user-friendly UIs and collaborated with the backend team on API integrations and Oracle PL/SQL database queries."
@@ -107,7 +106,7 @@
         "highlights": [
           "Static export on Cloudflare Edge — LCP ~172ms",
           "Contentful CMS + bilingual i18n (TH/EN)",
-          "Lighthouse Desktop 98 · A11y/SEO 100"
+          "Lighthouse Desktop 95 · A11y/SEO 100"
         ]
       },
       {
@@ -141,7 +140,7 @@
     "headline": "Let's build something",
     "headlineAccent": "remarkable",
     "headlineEnd": "together",
-    "message": "Currently open to Frontend Developer roles and exciting web projects! Ready to bring high-performance, intuitive user interfaces to life. Feel free to reach out directly via email.",
+    "message": "Currently open to Frontend Developer and IT Support & Helpdesk roles, as well as exciting projects! Feel free to reach out directly via email.",
     "timeLabel": "Chanthaburi, Thailand",
     "emailLabel": "Email",
     "phoneLabel": "Phone",
