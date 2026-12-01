@@ -87,6 +87,12 @@ export const AboutCard = ({ about }) => {
           <Code size={14} />
           {tAbout.tags?.frontendDev || "Frontend Dev"}
         </span>
+        {tAbout.tags?.itSupport && (
+          <span className="win-tag">
+            <Wrench size={14} />
+            {tAbout.tags.itSupport}
+          </span>
+        )}
         {tAbout.tags?.aiWorkflow && (
           <span className="win-tag">
             <Sparkles size={14} />
@@ -212,48 +218,53 @@ export const ExperienceCard = ({ experiences }) => {
           }
 
           return (
-            <div key={idx} className="win-timeline-entry">
-              {exp.companylogo && (
-                <img src={exp.companylogo} alt={exp.company} className="win-timeline-logo" loading="lazy" decoding="async" width="40" height="40" />
-              )}
-              <div className="win-timeline-body">
-                <div className="win-timeline-header">
-                  <span className="win-timeline-role">{exp.role}</span>
-                  <div className="win-timeline-badges">
-                    {displayDate && (
-                      <span className="win-badge">
-                        <Calendar size={11} />
-                        {displayDate}
-                      </span>
-                    )}
-                    {displayDuration && (
-                      <span className="win-badge win-badge-accent">
-                        <Clock size={11} />
-                        {displayDuration}
-                      </span>
-                    )}
+            <div key={idx} className="win-timeline-row">
+              <div className="win-timeline-spine" aria-hidden="true">
+                <div className={`win-timeline-dot ${idx === 0 ? "win-timeline-dot--active" : ""}`} />
+              </div>
+              <div className="win-timeline-entry">
+                {exp.companylogo && (
+                  <img src={exp.companylogo} alt={exp.company} className="win-timeline-logo" loading="lazy" decoding="async" width="40" height="40" />
+                )}
+                <div className="win-timeline-body">
+                  <div className="win-timeline-header">
+                    <span className="win-timeline-role">{exp.role}</span>
+                    <div className="win-timeline-badges">
+                      {displayDate && (
+                        <span className="win-badge">
+                          <Calendar size={11} />
+                          {displayDate}
+                        </span>
+                      )}
+                      {displayDuration && (
+                        <span className="win-badge win-badge-accent">
+                          <Clock size={11} />
+                          {displayDuration}
+                        </span>
+                      )}
+                    </div>
                   </div>
+                  <span className="win-timeline-company">{exp.company}</span>
+                  {(exp.type || exp.location) && (
+                    <div className="win-timeline-meta">
+                      {exp.type && (
+                        <span className="win-meta-pill">
+                          <Building2 size={12} />
+                          {exp.type}
+                        </span>
+                      )}
+                      {exp.location && (
+                        <span className="win-meta-pill">
+                          <MapPin size={12} />
+                          {exp.location}
+                        </span>
+                      )}
+                    </div>
+                  )}
+                  {exp.description && (
+                    <p className="win-timeline-desc">{exp.description}</p>
+                  )}
                 </div>
-                <span className="win-timeline-company">{exp.company}</span>
-                {(exp.type || exp.location) && (
-                  <div className="win-timeline-meta">
-                    {exp.type && (
-                      <span className="win-meta-pill">
-                        <Building2 size={12} />
-                        {exp.type}
-                      </span>
-                    )}
-                    {exp.location && (
-                      <span className="win-meta-pill">
-                        <MapPin size={12} />
-                        {exp.location}
-                      </span>
-                    )}
-                  </div>
-                )}
-                {exp.description && (
-                  <p className="win-timeline-desc">{exp.description}</p>
-                )}
               </div>
             </div>
           );
@@ -279,26 +290,35 @@ export const EducationCard = ({ education }) => {
     <div className="win-card-content">
       <div className="win-timeline">
         {entries.map((edu, idx) => (
-          <div key={idx} className="win-timeline-entry">
-            {edu.companylogo && (
-              <img src={edu.companylogo} alt={edu.institution} className="win-timeline-logo" loading="lazy" decoding="async" width="40" height="40" />
-            )}
-            <div className="win-timeline-body">
-              <div className="win-timeline-header">
-                <span className="win-timeline-role">{edu.institution}</span>
-                {edu.gpa && (
-                  <span className="win-badge win-badge-accent">
-                    {tEdu.gpaLabel || "GPA"} {edu.gpa}
-                  </span>
-                )}
+          <div key={idx} className="win-timeline-row">
+            <div className="win-timeline-spine" aria-hidden="true">
+              <div className={`win-timeline-dot ${idx === 0 ? "win-timeline-dot--active" : ""}`} />
+            </div>
+            <div className="win-timeline-entry">
+              {edu.companylogo && (
+                <img src={edu.companylogo} alt={edu.institution} className="win-timeline-logo" loading="lazy" decoding="async" width="40" height="40" />
+              )}
+              <div className="win-timeline-body">
+                <div className="win-timeline-header">
+                  <span className="win-timeline-role">{edu.institution}</span>
+                  <div className="win-timeline-badges">
+                    {edu.date && (
+                      <span className="win-badge">
+                        <Calendar size={11} />
+                        {edu.date}
+                      </span>
+                    )}
+                    {edu.gpa && (
+                      <span className="win-badge win-badge-accent">
+                        {tEdu.gpaLabel || "GPA"} {edu.gpa}
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <span className="win-timeline-company">
+                  {edu.role} · {edu.department}
+                </span>
               </div>
-              <span className="win-timeline-company">
-                {edu.role} · {edu.department}
-              </span>
-              <span className="win-timeline-desc" style={{ marginTop: '0.2rem', display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-                <Calendar size={13} style={{ color: 'var(--win-accent)' }} />
-                {edu.date}
-              </span>
             </div>
           </div>
         ))}
@@ -387,16 +407,14 @@ export const FeaturedProjectsCard = ({ ryuprojects }) => {
                 <p className="win-project-info">{proj.info}</p>
 
                 {proj.highlights && proj.highlights.length > 0 && (
-                  <div className="win-project-highlights">
+                  <ul className="win-project-highlights">
                     {proj.highlights.map((item, hIdx) => {
                       const hasDash = item.includes("—");
                       const parts = hasDash ? item.split("—") : [item];
 
                       return (
-                        <div key={hIdx} className="win-project-highlight-item">
-                          <span className="win-highlight-bullet">
-                            <Check size={11} strokeWidth={2.5} />
-                          </span>
+                        <li key={hIdx} className="win-project-highlight-item">
+                          <span className="win-highlight-dot">•</span>
                           <span className="win-highlight-text">
                             {hasDash ? (
                               <>
@@ -410,10 +428,10 @@ export const FeaturedProjectsCard = ({ ryuprojects }) => {
                               item
                             )}
                           </span>
-                        </div>
+                        </li>
                       );
                     })}
-                  </div>
+                  </ul>
                 )}
 
                 {/* Only render action button for CHP Rolling website */}
