@@ -10,14 +10,14 @@
   },
   "hero": {
     "title": "Frontend Developer & IT Support",
-    "bio": "Frontend Developer specializing in React, Next.js, and TypeScript with AI-assisted workflows and backend collaboration (Spring Boot, Supabase, PostgreSQL). Skilled in IT Support & Helpdesk, including PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration.",
+    "bio": "Frontend developer with 1 year and 10 months of production Cloud ERP experience. Builds web and mobile apps with React, Next.js, and TypeScript, backed by hands-on IT support and basic server administration.",
     "downloadCv": "Download CV",
     "contactMe": "Contact Me"
   },
   "about": {
     "title": "About Me",
     "badge": "Background",
-    "message": "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile applications with React, Next.js, TypeScript, and React Native.\n\nI actively integrate AI-assisted workflows to accelerate delivery, leveraging solid engineering fundamentals to architect solutions and engineer precise prompts. Experienced in collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure seamless REST API integration and reliable execution.\n\nAdditionally, I bring practical IT Support & Helpdesk experience along with foundational hardware knowledge—ranging from PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration to basic server administration for the company I previously worked at—giving me a well-rounded understanding of both user-facing applications and IT infrastructure.",
+    "message": "Hi, I'm Supawich (Ryu), an Electronic Computer Technology graduate from King Mongkut's University of Technology North Bangkok (KMUTNB).\n\nI build fast, responsive web and mobile apps with React, Next.js, TypeScript, and React Native. I use AI tools to cut repetitive coding while keeping the code structure clean and maintainable. Working closely with backend teams on Spring Boot, Supabase, and PostgreSQL gave me practical experience integrating REST APIs into frontend systems.\n\nMy background in IT support, PC hardware repair, Windows Server setup, and Virtual Machine configuration helps me trace issues from the UI down to the underlying infrastructure.",
     "tags": {
       "kmutnb": "KMUTNB '26",
       "location": "Chanthaburi, Thailand",
@@ -45,21 +45,25 @@
         "duration": "1 yr 10 mos",
         "type": "Full-time · On-site",
         "location": "Chanthaburi, Thailand",
-        "description": "Developed and maintained enterprise Cloud ERP frontends using JSP and React for internal projects like PMS and ERP (New TechStack). Designed and built responsive, user-friendly UIs and collaborated with the backend team on API integrations and Oracle PL/SQL database queries."
+        "description": [
+          "Built and maintained enterprise Cloud ERP frontends with JSP, and developed internal PMS and next-gen ERP apps with React.",
+          "Designed responsive UIs, integrated REST APIs with the backend team, and wrote Oracle PL/SQL queries.",
+          "Handled basic on-site server and Virtual Machine administration."
+        ]
       },
       {
         "role": "IT Support & Network",
         "company": "Chanthaburi Technical College",
         "date": "June – July 2021",
         "duration": "2 mos",
-        "description": "Administered local campus network infrastructure, configured hardware peripherals, and delivered fast technical support across departments."
+        "description": "Maintained campus network infrastructure, configured workstations and peripherals, and provided IT support across departments."
       },
       {
         "role": "Computer Technician",
         "company": "Advice IT Infinite Chanthaburi",
         "date": "Sep 2018 – Mar 2019",
         "duration": "7 mos",
-        "description": "Diagnosed PC system faults, assembled custom high-performance builds, and performed hardware/software repairs for retail clients."
+        "description": "Diagnosed PC faults, assembled custom builds to spec, and handled hardware and software repairs for retail customers."
       }
     ]
   },
@@ -71,7 +75,7 @@
       {
         "institution": "King Mongkut's University of Technology North Bangkok",
         "role": "Bachelor's Degree",
-        "department": "Electronics Computer Technology",
+        "department": "Electronic Computer Technology",
         "date": "2022 – 2026",
         "gpa": "2.85"
       },
@@ -85,7 +89,7 @@
       {
         "institution": "Chanthaburi Technical College",
         "role": "Vocational Certificate",
-        "department": "Computer Technical",
+        "department": "Computer Technician",
         "date": "2017 – 2020",
         "gpa": "3.62"
       }
@@ -102,33 +106,33 @@
         "name": "CHP Rolling Engineering",
         "tag": "Next.js · TypeScript · Tailwind CSS · Cloudflare",
         "badge": "Production",
-        "info": "B2B corporate site for an industrial roller manufacturer. Live on production.",
+        "info": "B2B corporate website for an industrial roller manufacturer, live in production.",
         "highlights": [
-          "Static export on Cloudflare Edge — LCP ~172ms",
-          "Contentful CMS + bilingual i18n (TH/EN)",
-          "Lighthouse Desktop 95 · A11y/SEO 100"
+          "Built with Next.js static export on Cloudflare Edge with ~172ms LCP.",
+          "Integrated Contentful CMS with bilingual Thai and English support.",
+          "Scored 95 on Lighthouse Desktop, with 100 in Accessibility and 100 in SEO."
         ]
       },
       {
         "name": "GRPlan",
         "tag": "React Native · Spring Boot · PostgreSQL",
-        "badge": "Capstone Project",
-        "info": "All-in-one mobile app combining calendar and smart notes with group collaboration (Handled Frontend development with React Native).",
+        "badge": "Capstone",
+        "info": "Group calendar and shared notes mobile app for team coordination.",
         "highlights": [
-          "Core Role — Spearheaded entire Frontend development (React Native), UI/UX design & state architecture",
-          "API Integration — Partnered closely with backend teammate who engineered the Spring Boot, Supabase & PostgreSQL services",
-          "Key Features — Group event scheduling, rich notes with attachments/location, and advance alerts"
+          "Built the React Native frontend, UI/UX, and state structure.",
+          "Integrated REST APIs with a backend built on Spring Boot, Supabase, and PostgreSQL.",
+          "Implemented group event scheduling, notes with photo and location attachments, and advance reminders."
         ]
       },
       {
         "name": "Portfolio Website (2024)",
-        "tag": "React · Node.js · MongoDB",
-        "info": "Responsive portfolio with multi-language support."
+        "tag": "React · SCSS · i18n",
+        "info": "Previous personal portfolio built with React and SCSS, supporting responsive layouts and Thai/English switching."
       },
       {
         "name": "Student Examination System",
         "tag": "VB.Net · Desktop App",
-        "info": "Testing app for 3rd-graders with randomized questions and auto-scoring."
+        "info": "Desktop exam app for 3rd-grade students built with VB.Net, with randomized questions and automatic grading."
       }
     ]
   },
@@ -136,11 +140,11 @@
     "title": "GitHub Repositories"
   },
   "contact": {
-    "title": "Get in Touch",
-    "headline": "Let's build something",
-    "headlineAccent": "remarkable",
-    "headlineEnd": "together",
-    "message": "Currently open to Frontend Developer and IT Support & Helpdesk roles, as well as exciting projects! Feel free to reach out directly via email.",
+    "title": "Contact",
+    "headline": "Open to",
+    "headlineAccent": "new roles",
+    "headlineEnd": "and projects",
+    "message": "Open to Frontend Developer and IT Support & Helpdesk roles. Reach out directly by email or LinkedIn.",
     "timeLabel": "Chanthaburi, Thailand",
     "emailLabel": "Email",
     "phoneLabel": "Phone",
