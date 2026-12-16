@@ -373,13 +373,13 @@ export const FeaturedProjectsCard = ({ ryuprojects }) => {
                   </div>
                 ) : (
                   <div className="win-project-browser-frame">
-                    <div className="win-project-browser-bar">
-                      <div className="win-browser-dots win-browser-controls-win">
+                    <div className="win-project-browser-bar" aria-hidden="true">
+                      <span className="win-browser-title">{proj.name}</span>
+                      <div className="win-browser-dots">
                         <span className="dot dot--min" />
                         <span className="dot dot--max" />
                         <span className="dot dot--close" />
                       </div>
-
                     </div>
                     <img
                       src={proj.img}
