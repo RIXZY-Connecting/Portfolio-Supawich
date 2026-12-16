@@ -30,66 +30,66 @@
     radial-gradient(circle 600px at 50% 85%, rgba(135, 198, 255, 0.35) 0%, transparent 70%),
     linear-gradient(155deg, #6FAEEB 0%, #89C0F5 30%, #AED8FD 65%, #DBEEFE 100%);
 
-  /* Window Title Bar (XP Luna Blue gradient) */
-  --win-titlebar-bg: linear-gradient(180deg, #2481EC 0%, #176FD8 45%, #125EC4 100%);
-  --win-titlebar-inactive: linear-gradient(180deg, #2481EC 0%, #176FD8 45%, #125EC4 100%);
+  /* Window Title Bar (Frutiger Aero Glossy Blue) */
+  --win-titlebar-bg: linear-gradient(180deg, rgba(96, 182, 255, 0.94) 0%, rgba(34, 132, 232, 0.92) 49%, rgba(18, 104, 204, 0.95) 51%, rgba(44, 148, 244, 0.93) 100%);
+  --win-titlebar-inactive: linear-gradient(180deg, rgba(132, 196, 250, 0.85) 0%, rgba(82, 158, 232, 0.85) 100%);
   --win-titlebar-text: #FFFFFF;
-  --win-titlebar-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
-  --win-titlebar-radius: 8px 8px 0 0;
+  --win-titlebar-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 1px 2px rgba(10, 58, 122, 0.22);
+  --win-titlebar-radius: 10px 10px 0 0;
 
-  /* Window Body */
-  --win-body-bg: #ECE9D8;
-  --win-body-border: #176FD8;
-  --win-body-inner-bg: #FFFFFF;
-  --win-body-radius: 0 0 0 0;
+  /* Window Body (Frosted Aero Glass) */
+  --win-body-bg: rgba(242, 249, 255, 0.78);
+  --win-body-border: rgba(58, 148, 234, 0.55);
+  --win-body-inner-bg: rgba(255, 255, 255, 0.85);
+  --win-body-radius: 0 0 10px 10px;
 
   /* Window Control Buttons */
-  --win-btn-bg: linear-gradient(180deg, #3C8CF6 0%, #236CC6 100%);
-  --win-btn-hover: linear-gradient(180deg, #5CA6FF 0%, #3C8CF6 100%);
-  --win-btn-close-bg: linear-gradient(180deg, #E78B72 0%, #C7523B 40%, #B3432C 100%);
-  --win-btn-close-hover: linear-gradient(180deg, #FF9F8A 0%, #E05540 100%);
+  --win-btn-bg: linear-gradient(180deg, rgba(118, 194, 255, 0.9) 0%, rgba(42, 134, 232, 0.9) 49%, rgba(26, 112, 210, 0.95) 51%, rgba(56, 152, 242, 0.9) 100%);
+  --win-btn-hover: linear-gradient(180deg, rgba(152, 214, 255, 0.95) 0%, rgba(68, 162, 248, 0.95) 50%, rgba(44, 138, 234, 0.98) 100%);
+  --win-btn-close-bg: linear-gradient(180deg, #F49B85 0%, #D9533B 49%, #C03C24 51%, #E16852 100%);
+  --win-btn-close-hover: linear-gradient(180deg, #FFB8A6 0%, #EE664D 50%, #D9472E 100%);
   --win-btn-text: #FFFFFF;
-  --win-btn-border: rgba(0, 0, 0, 0.35);
+  --win-btn-border: rgba(255, 255, 255, 0.45);
   --win-btn-size: 21px;
 
-  /* Taskbar */
-  --taskbar-bg: linear-gradient(180deg, #3168D5 0%, #1F3FA2 3%, #1941A5 40%, #245EDC 97%, #4990E0 100%);
-  --taskbar-border-top: #0E44C1;
+  /* Taskbar (Aero Translucent Bar) */
+  --taskbar-bg: linear-gradient(180deg, rgba(64, 152, 244, 0.86) 0%, rgba(28, 106, 206, 0.88) 49%, rgba(16, 82, 180, 0.92) 51%, rgba(38, 126, 226, 0.88) 100%);
+  --taskbar-border-top: rgba(14, 74, 168, 0.7);
   --taskbar-text: #FFFFFF;
 
-  /* Start Button (XP Green) */
-  --start-bg: linear-gradient(180deg, #5DBF40 0%, #3C9C26 40%, #2F8A1D 60%, #5EBD42 100%);
-  --start-hover: linear-gradient(180deg, #75D558 0%, #4DB834 40%, #3CA127 60%, #75D558 100%);
+  /* Start Button (Glossy Aero Green Gel) */
+  --start-bg: linear-gradient(180deg, #8EEB66 0%, #4DC232 48%, #2E9A18 52%, #5CD440 100%);
+  --start-hover: linear-gradient(180deg, #A4F57E 0%, #60D442 48%, #3EB024 52%, #72E456 100%);
   --start-text: #FFFFFF;
-  --start-border: #2D7E18;
-  --start-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  --start-border: rgba(255, 255, 255, 0.45);
+  --start-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 6px rgba(24, 104, 18, 0.35);
 
   /* Accent & Text */
-  --win-accent: #0054E3;
-  --win-accent-hover: #003FB5;
-  --win-accent-light: rgba(0, 84, 227, 0.08);
-  --win-accent-border: rgba(0, 84, 227, 0.3);
+  --win-accent: #0066D6;
+  --win-accent-hover: #0050B3;
+  --win-accent-light: rgba(0, 118, 230, 0.10);
+  --win-accent-border: rgba(0, 122, 235, 0.32);
 
-  --text-primary: #000000;
-  --text-secondary: #333333;
-  --text-muted: #575757;
+  --text-primary: #0A192F;
+  --text-secondary: #223854;
+  --text-muted: #4A6382;
 
-  /* Surfaces */
-  --surface-bg: #ECE9D8;
-  --surface-raised: #F1EFE2;
-  --surface-sunken: #D6D2C2;
-  --surface-hover: #E2DFD0;
-  --surface-border: #ACA899;
-  --surface-border-light: #D5D2C6;
+  /* Surfaces (Frosted Glass Cards) */
+  --surface-bg: rgba(242, 249, 255, 0.78);
+  --surface-raised: rgba(255, 255, 255, 0.72);
+  --surface-sunken: rgba(220, 238, 255, 0.55);
+  --surface-hover: rgba(255, 255, 255, 0.92);
+  --surface-border: rgba(108, 174, 235, 0.48);
+  --surface-border-light: rgba(128, 188, 245, 0.38);
 
   /* Shadows */
-  --shadow-window: 2px 3px 8px rgba(0, 0, 0, 0.2);
-  --shadow-window-active: 2px 3px 8px rgba(0, 0, 0, 0.2);
-  --shadow-btn: 0 1px 2px rgba(0, 0, 0, 0.15);
+  --shadow-window: 0 10px 30px rgba(14, 68, 138, 0.16), 0 2px 6px rgba(14, 68, 138, 0.08);
+  --shadow-window-active: 0 12px 34px rgba(14, 68, 138, 0.22), 0 2px 8px rgba(14, 68, 138, 0.10);
+  --shadow-btn: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 5px rgba(0, 88, 196, 0.22);
 
   /* Systray */
-  --systray-bg: linear-gradient(180deg, #0F73D7 0%, #0D5EB6 100%);
-  --systray-border: rgba(0, 0, 0, 0.2);
+  --systray-bg: linear-gradient(180deg, rgba(24, 132, 236, 0.88) 0%, rgba(14, 98, 194, 0.92) 100%);
+  --systray-border: rgba(255, 255, 255, 0.28);
   --systray-text: #FFFFFF;
 
   /* Desktop Icons */
@@ -99,78 +99,78 @@
   --icon-selected-bg: rgba(0, 84, 227, 0.35);
 }
 
-/* ---- DARK: Windows 7 Aero Glass ---- */
+/* ---- DARK: Dark Aero (frutiger-aero.org/dark-aero — Obsidian Glass + Neon Backlight) ---- */
 [data-theme="dark"] {
 
 
-  /* Desktop Wallpaper (Win7 Aero Dark Night Sky) */
+  /* Desktop Wallpaper (Obsidian Dark Aero + Electric Cyan/Emerald Backlight) */
   --desktop-bg:
-    radial-gradient(ellipse 70% 50% at 20% 20%, rgba(45, 95, 175, 0.4) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 60% at 80% 35%, rgba(25, 65, 135, 0.35) 0%, transparent 60%),
-    radial-gradient(circle 600px at 50% 85%, rgba(20, 50, 110, 0.3) 0%, transparent 70%),
-    linear-gradient(165deg, #07101E 0%, #0C1C36 35%, #0A162B 70%, #050B15 100%);
+    radial-gradient(ellipse 65% 45% at 22% 18%, rgba(0, 195, 255, 0.22) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 50% at 82% 32%, rgba(0, 225, 175, 0.14) 0%, transparent 60%),
+    radial-gradient(circle 580px at 50% 88%, rgba(20, 110, 220, 0.22) 0%, transparent 70%),
+    linear-gradient(165deg, #03050A 0%, #070D18 38%, #050912 72%, #020307 100%);
 
-  /* Window Title Bar (Aero Glass) */
-  --win-titlebar-bg: linear-gradient(180deg, rgba(45, 85, 145, 0.85) 0%, rgba(25, 55, 105, 0.85) 50%, rgba(18, 40, 80, 0.9) 100%);
-  --win-titlebar-inactive: linear-gradient(180deg, rgba(45, 85, 145, 0.85) 0%, rgba(25, 55, 105, 0.85) 50%, rgba(18, 40, 80, 0.9) 100%);
+  /* Window Title Bar (Obsidian Smoked Aero Glass) */
+  --win-titlebar-bg: linear-gradient(180deg, rgba(110, 128, 155, 0.55) 0%, rgba(36, 46, 62, 0.82) 49%, rgba(12, 16, 24, 0.94) 51%, rgba(24, 38, 58, 0.86) 100%);
+  --win-titlebar-inactive: linear-gradient(180deg, rgba(64, 76, 94, 0.55) 0%, rgba(18, 24, 34, 0.82) 100%);
   --win-titlebar-text: #FFFFFF;
-  --win-titlebar-shadow: 0 0 1px rgba(120, 180, 255, 0.4), 0 1px 4px rgba(0, 0, 0, 0.5);
-  --win-titlebar-radius: 6px 6px 0 0;
+  --win-titlebar-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 1px 6px rgba(0, 0, 0, 0.75);
+  --win-titlebar-radius: 10px 10px 0 0;
 
-  /* Window Body */
-  --win-body-bg: rgba(24, 24, 28, 0.94);
-  --win-body-border: rgba(90, 150, 220, 0.35);
-  --win-body-inner-bg: rgba(30, 30, 35, 0.95);
-  --win-body-radius: 0 0 6px 6px;
+  /* Window Body (Deep Obsidian Smoked Glass) */
+  --win-body-bg: rgba(11, 15, 23, 0.82);
+  --win-body-border: rgba(155, 205, 255, 0.32);
+  --win-body-inner-bg: rgba(16, 22, 33, 0.88);
+  --win-body-radius: 0 0 10px 10px;
 
-  /* Window Control Buttons (Win7 style) */
-  --win-btn-bg: linear-gradient(180deg, rgba(80, 120, 180, 0.4) 0%, rgba(50, 80, 130, 0.3) 100%);
-  --win-btn-hover: linear-gradient(180deg, rgba(100, 150, 220, 0.6) 0%, rgba(70, 110, 170, 0.5) 100%);
-  --win-btn-close-bg: linear-gradient(180deg, rgba(220, 70, 50, 0.7) 0%, rgba(180, 40, 30, 0.6) 100%);
-  --win-btn-close-hover: linear-gradient(180deg, rgba(255, 100, 80, 0.9) 0%, rgba(220, 60, 40, 0.8) 100%);
+  /* Window Control Buttons (Win7 Chrome/Obsidian style) */
+  --win-btn-bg: linear-gradient(180deg, rgba(160, 185, 215, 0.38) 0%, rgba(45, 58, 78, 0.55) 50%, rgba(22, 30, 44, 0.7) 100%);
+  --win-btn-hover: linear-gradient(180deg, rgba(140, 215, 255, 0.65) 0%, rgba(36, 130, 210, 0.72) 100%);
+  --win-btn-close-bg: linear-gradient(180deg, rgba(245, 110, 90, 0.82) 0%, rgba(185, 42, 32, 0.85) 50%, rgba(145, 24, 18, 0.9) 100%);
+  --win-btn-close-hover: linear-gradient(180deg, rgba(255, 135, 115, 0.95) 0%, rgba(225, 58, 42, 0.92) 100%);
   --win-btn-text: #FFFFFF;
-  --win-btn-border: rgba(120, 180, 255, 0.25);
+  --win-btn-border: rgba(210, 230, 255, 0.34);
   --win-btn-size: 22px;
 
-  /* Taskbar (Win7 Glass) */
-  --taskbar-bg: rgba(16, 16, 20, 0.82);
-  --taskbar-border-top: rgba(100, 160, 230, 0.3);
+  /* Taskbar (Obsidian Chrome Glass Taskbar) */
+  --taskbar-bg: linear-gradient(180deg, rgba(96, 112, 136, 0.58) 0%, rgba(24, 30, 42, 0.88) 49%, rgba(8, 11, 17, 0.95) 51%, rgba(18, 26, 40, 0.9) 100%);
+  --taskbar-border-top: rgba(160, 210, 255, 0.34);
   --taskbar-text: #FFFFFF;
 
-  /* Start Button (Win7 Orb) */
-  --start-bg: radial-gradient(circle at 50% 35%, #5BA6E0 0%, #2B6FB5 50%, #1A4D7A 100%);
-  --start-hover: radial-gradient(circle at 50% 35%, #7BC0F0 0%, #3D8FD5 50%, #2B6FB5 100%);
+  /* Start Button (2000s Win7 Glowing Cyan/Cobalt Orb) */
+  --start-bg: radial-gradient(circle at 50% 28%, #9CE4FF 0%, #2492EA 44%, #0E4582 80%, #072448 100%);
+  --start-hover: radial-gradient(circle at 50% 28%, #C2F2FF 0%, #3EB0FF 44%, #1862B2 80%, #0C3A70 100%);
   --start-text: #FFFFFF;
-  --start-border: rgba(100, 180, 255, 0.4);
-  --start-shadow: 0 0 12px rgba(91, 166, 224, 0.4), 0 2px 6px rgba(0,0,0,0.4);
+  --start-border: rgba(175, 232, 255, 0.6);
+  --start-shadow: 0 0 18px rgba(0, 190, 255, 0.55), inset 0 1px 2px rgba(255, 255, 255, 0.8), 0 2px 6px rgba(0,0,0,0.65);
 
   /* Accent & Text */
-  --win-accent: #4B93D1;
-  --win-accent-hover: #6BB0E8;
-  --win-accent-light: rgba(75, 147, 209, 0.12);
-  --win-accent-border: rgba(75, 147, 209, 0.35);
+  --win-accent: #38B6FF;
+  --win-accent-hover: #6ACAFF;
+  --win-accent-light: rgba(56, 182, 255, 0.14);
+  --win-accent-border: rgba(92, 200, 255, 0.38);
 
-  --text-primary: #F0F0F0;
-  --text-secondary: #B8B8B8;
-  --text-muted: #9E9E9E;
+  --text-primary: #F4F8FF;
+  --text-secondary: #C5D1E0;
+  --text-muted: #8FA1B8;
 
-  /* Surfaces */
-  --surface-bg: rgba(28, 28, 32, 0.92);
-  --surface-raised: rgba(40, 40, 48, 0.85);
-  --surface-sunken: rgba(18, 18, 22, 0.9);
-  --surface-hover: rgba(55, 55, 65, 0.85);
-  --surface-border: rgba(100, 160, 230, 0.2);
-  --surface-border-light: rgba(255, 255, 255, 0.06);
+  /* Surfaces (Obsidian Smoked Glass Cards) */
+  --surface-bg: rgba(12, 16, 24, 0.84);
+  --surface-raised: rgba(20, 27, 39, 0.74);
+  --surface-sunken: rgba(7, 10, 16, 0.82);
+  --surface-hover: rgba(30, 42, 60, 0.85);
+  --surface-border: rgba(155, 205, 255, 0.24);
+  --surface-border-light: rgba(185, 220, 255, 0.11);
 
   /* Shadows */
-  --shadow-window: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 1px rgba(100, 160, 230, 0.3);
-  --shadow-window-active: 0 4px 20px rgba(0, 0, 0, 0.5), 0 0 1px rgba(100, 160, 230, 0.3);
-  --shadow-btn: 0 1px 4px rgba(0, 0, 0, 0.4);
+  --shadow-window: 0 14px 40px rgba(0, 0, 0, 0.72), 0 0 22px rgba(0, 170, 255, 0.10), inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+  --shadow-window-active: 0 16px 44px rgba(0, 0, 0, 0.82), 0 0 26px rgba(0, 185, 255, 0.18), inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+  --shadow-btn: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 10px rgba(0, 0, 0, 0.55);
 
   /* Systray */
-  --systray-bg: rgba(30, 30, 38, 0.7);
-  --systray-border: rgba(100, 160, 230, 0.15);
-  --systray-text: #D0D0D0;
+  --systray-bg: linear-gradient(180deg, rgba(44, 56, 74, 0.72) 0%, rgba(16, 22, 32, 0.85) 100%);
+  --systray-border: rgba(160, 210, 255, 0.22);
+  --systray-text: #E2EEFF;
 
   /* Desktop Icons */
   --icon-text: #FFFFFF;
@@ -230,7 +230,8 @@ html[lang="th"] {
       font-size: 0.84rem;
     }
   
-    .win-timeline-desc {
+    .win-timeline-desc,
+    .win-timeline-list {
       font-size: 0.86rem;
       line-height: 1.65;
     }
@@ -311,6 +312,38 @@ input:focus-visible {
   outline-offset: 2px;
 }
 
+/* 2000s Aqua / Aero Glossy Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-sunken);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6EC0FF 0%, #2484E8 50%, #1468C8 100%);
+  border: 2px solid transparent;
+  background-clip: content-box;
+
+  &:hover {
+    background: linear-gradient(90deg, #8AD0FF 0%, #3A98F8 50%, #1C78DE 100%);
+    background-clip: content-box;
+  }
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #4E96E0 0%, #24589A 50%, #163B70 100%);
+  background-clip: content-box;
+
+  &:hover {
+    background: linear-gradient(90deg, #6CB4FF 0%, #3272BE 50%, #1E5094 100%);
+    background-clip: content-box;
+  }
+}
+
 /* ============================================================
    DESKTOP SHELL — Full viewport simulation
    ============================================================ */
@@ -322,84 +355,84 @@ input:focus-visible {
   transition: background 0.4s ease;
 }
 
-/* Desktop Wallpaper — Animated Color-Shifting Gradient */
+/* Desktop Wallpaper — Frutiger Aero Sky, Aqua & Bokeh Orbs */
 .win-wallpaper {
   position: fixed;
   inset: 0;
   z-index: 0;
   overflow: hidden;
 
-  /* Animated gradient background */
+  /* Animated sky-to-aqua-to-mint gradient */
   background:
     linear-gradient(
-      135deg,
-      #6FAEEB 0%,
-      #89C0F5 14%,
-      #7BA8E8 28%,
-      #AED8FD 42%,
-      #82B5E8 57%,
-      #93C6F2 71%,
-      #DBEEFE 85%,
-      #6FAEEB 100%
+      145deg,
+      #48A2F4 0%,
+      #63C4F7 18%,
+      #84E0F4 36%,
+      #AEEFE8 52%,
+      #78CEFA 70%,
+      #58B6F6 86%,
+      #48A2F4 100%
     );
   background-size: 400% 400%;
-  animation: bgColorShift 18s ease-in-out infinite;
+  animation: bgColorShift 20s ease-in-out infinite;
 
-  /* Ambient light bloom */
+  /* Luminous Frutiger Aero bokeh orbs & horizon bloom */
   &::before {
     content: "";
     position: absolute;
-    inset: -15%;
+    inset: -12%;
     background:
-      radial-gradient(ellipse 65% 45% at 25% 25%, rgba(255, 255, 255, 0.45) 0%, transparent 60%),
-      radial-gradient(ellipse 55% 55% at 75% 65%, rgba(85, 165, 255, 0.28) 0%, transparent 60%),
-      radial-gradient(ellipse 75% 40% at 50% 95%, rgba(220, 240, 255, 0.5) 0%, transparent 70%);
-    filter: blur(50px);
+      radial-gradient(circle 220px at 16% 24%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.18) 55%, transparent 72%),
+      radial-gradient(circle 140px at 26% 18%, rgba(255, 255, 255, 0.55) 0%, transparent 70%),
+      radial-gradient(circle 280px at 82% 28%, rgba(185, 248, 255, 0.6) 0%, rgba(110, 215, 255, 0.18) 55%, transparent 75%),
+      radial-gradient(circle 190px at 74% 72%, rgba(145, 245, 220, 0.45) 0%, transparent 70%),
+      radial-gradient(ellipse 80% 45% at 50% 96%, rgba(235, 252, 255, 0.75) 0%, transparent 72%);
+    filter: blur(28px);
     pointer-events: none;
   }
 
-  /* Animated floating dot-matrix pattern */
+  /* 2000s Frutiger Aero sweeping diagonal aurora light ribbons */
   &::after {
     content: "";
     position: absolute;
-    inset: 0;
-    background-image: radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1px);
-    background-size: 28px 28px;
-    opacity: 0.25;
+    inset: -10%;
+    background:
+      linear-gradient(122deg, transparent 18%, rgba(255, 255, 255, 0.24) 34%, rgba(255, 255, 255, 0.06) 44%, transparent 56%),
+      linear-gradient(148deg, transparent 42%, rgba(165, 245, 255, 0.22) 58%, transparent 74%);
     pointer-events: none;
-    animation: dotPatternDrift 30s linear infinite;
-    mask-image: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 80%);
-    -webkit-mask-image: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 80%);
   }
 }
 
-/* Dark mode wallpaper — animated deep-space gradient */
+/* Dark mode wallpaper — Dark Aero Obsidian Night + Neon Cyan/Emerald Light Flares */
 [data-theme="dark"] .win-wallpaper {
   background:
     linear-gradient(
-      135deg,
-      #07101E 0%,
-      #0C1C36 14%,
-      #112A4D 28%,
-      #0A162B 42%,
-      #0E2040 57%,
-      #081525 71%,
-      #050B15 85%,
-      #07101E 100%
+      145deg,
+      #020408 0%,
+      #060D1A 20%,
+      #0A192E 38%,
+      #050E1C 56%,
+      #09182D 74%,
+      #040811 88%,
+      #020408 100%
     );
   background-size: 400% 400%;
-  animation: bgColorShiftDark 20s ease-in-out infinite;
+  animation: bgColorShiftDark 22s ease-in-out infinite;
 
   &::before {
     background:
-      radial-gradient(ellipse 65% 45% at 25% 25%, rgba(55, 120, 210, 0.3) 0%, transparent 60%),
-      radial-gradient(ellipse 55% 55% at 75% 65%, rgba(35, 85, 175, 0.25) 0%, transparent 60%),
-      radial-gradient(ellipse 75% 40% at 50% 95%, rgba(20, 55, 120, 0.35) 0%, transparent 70%);
+      radial-gradient(ellipse 62% 24% at 22% 18%, rgba(0, 195, 255, 0.28) 0%, transparent 66%),
+      radial-gradient(ellipse 54% 22% at 78% 26%, rgba(0, 235, 190, 0.18) 0%, transparent 66%),
+      radial-gradient(circle 210px at 16% 74%, rgba(0, 145, 255, 0.20) 0%, transparent 72%),
+      radial-gradient(circle 250px at 82% 76%, rgba(0, 195, 245, 0.18) 0%, transparent 72%),
+      radial-gradient(ellipse 80% 40% at 50% 96%, rgba(12, 74, 158, 0.34) 0%, transparent 72%);
   }
 
   &::after {
-    background-image: radial-gradient(rgba(100, 180, 255, 0.25) 1px, transparent 1px);
-    opacity: 0.18;
+    background:
+      linear-gradient(122deg, transparent 18%, rgba(0, 195, 255, 0.10) 34%, rgba(0, 235, 190, 0.04) 45%, transparent 58%),
+      linear-gradient(148deg, transparent 44%, rgba(90, 180, 255, 0.09) 60%, transparent 76%);
   }
 }
 
@@ -499,16 +532,34 @@ input:focus-visible {
   margin: 0 auto 20px;
   max-width: var(--container-max);
   width: calc(100% - 32px);
-  border-radius: 8px 8px 0 0;
+  border-radius: 10px;
+  border: 1px solid var(--win-body-border);
   box-shadow: var(--shadow-window);
   overflow: hidden;
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+
+  /* 7.css Aero diagonal glass reflection streak */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 22%, transparent 40%, rgba(255, 255, 255, 0.05) 56%, transparent 74%);
+    pointer-events: none;
+    z-index: 3;
+  }
 }
 
-/* Aero glass frame for Win7 */
+/* Aero glass frame for Win7 / Dark Aero */
 [data-theme="dark"] .win-window {
   border: 1px solid var(--win-body-border);
-  border-radius: 6px;
-  backdrop-filter: blur(2px);
+  border-radius: 10px;
+  backdrop-filter: blur(18px) saturate(155%);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+
+  &::before {
+    background: linear-gradient(125deg, rgba(255, 255, 255, 0.09) 0%, rgba(180, 225, 255, 0.03) 24%, transparent 42%, rgba(255, 255, 255, 0.035) 58%, transparent 76%);
+  }
 }
 
 /* Title Bar */
@@ -526,19 +577,24 @@ input:focus-visible {
   user-select: none;
   position: relative;
   overflow: hidden;
+
+  /* Frutiger Aero glossy top-half glass sheen */
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.08) 100%);
+    pointer-events: none;
+    border-radius: var(--win-titlebar-radius);
+  }
 }
 
 /* Win7 Aero glass reflection on title bar */
 [data-theme="dark"] .win-titlebar::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 50%;
-  background: linear-gradient(180deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.03) 100%);
-  pointer-events: none;
-  border-radius: var(--win-titlebar-radius);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.03) 100%);
 }
 
 .win-titlebar-left {
@@ -620,22 +676,19 @@ input:focus-visible {
   }
 }
 
-/* Window Body */
+/* Window Body (Frosted Aero Glass) */
 .win-body {
   background: var(--win-body-bg);
-  border-left: 3px solid var(--win-body-border);
-  border-right: 3px solid var(--win-body-border);
-  border-bottom: 3px solid var(--win-body-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
   border-radius: var(--win-body-radius);
   min-height: 80px;
 }
 
 /* Win7 Aero body style */
 [data-theme="dark"] .win-body {
-  border-color: var(--win-body-border);
-  border-width: 1px;
-  border-top: none;
-  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(150, 205, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 /* ============================================================
@@ -656,14 +709,34 @@ input:focus-visible {
 }
 
 .win-hero-card {
-  border-radius: 8px 8px 0 0;
+  position: relative;
+  border-radius: 10px;
+  border: 1px solid var(--win-body-border);
   box-shadow: var(--shadow-window);
   overflow: hidden;
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+
+  /* 7.css Aero diagonal glass reflection streak */
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 22%, transparent 40%, rgba(255, 255, 255, 0.05) 56%, transparent 74%);
+    pointer-events: none;
+    z-index: 3;
+  }
 }
 
 [data-theme="dark"] .win-hero-card {
   border: 1px solid var(--win-body-border);
-  border-radius: 6px;
+  border-radius: 10px;
+  backdrop-filter: blur(18px) saturate(155%);
+  -webkit-backdrop-filter: blur(18px) saturate(155%);
+
+  &::before {
+    background: linear-gradient(125deg, rgba(255, 255, 255, 0.09) 0%, rgba(180, 225, 255, 0.03) 24%, transparent 42%, rgba(255, 255, 255, 0.035) 58%, transparent 76%);
+  }
 }
 
 .win-hero-titlebar {
@@ -674,11 +747,24 @@ input:focus-visible {
   height: var(--titlebar-height);
   padding: 0 4px 0 8px;
   background: var(--win-titlebar-bg);
+  box-shadow: var(--win-titlebar-shadow);
   border-radius: var(--win-titlebar-radius);
   -webkit-user-select: none;
   user-select: none;
   position: relative;
   overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.08) 100%);
+    pointer-events: none;
+    border-radius: var(--win-titlebar-radius);
+  }
 }
 
 .win-hero-titlebar-right {
@@ -699,8 +785,6 @@ input:focus-visible {
   background: rgba(0, 0, 0, 0.22);
   border: 1px solid rgba(255, 255, 255, 0.3);
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2), 0 1px 0 rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
   transition: all 0.2s ease;
   user-select: none;
   -webkit-user-select: none;
@@ -786,17 +870,15 @@ input:focus-visible {
   gap: clamp(1.25rem, 2.5vw, 2.5rem);
   padding: clamp(1.25rem, 3vw, 2rem);
   background: var(--win-body-bg);
-  border-left: 3px solid var(--win-body-border);
-  border-right: 3px solid var(--win-body-border);
-  border-bottom: 3px solid var(--win-body-border);
+  border-top: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  border-radius: var(--win-body-radius);
 }
 
 [data-theme="dark"] .win-hero-body {
-  border-color: var(--win-body-border);
-  border-width: 1px;
-  border-top: none;
-  backdrop-filter: blur(8px);
-  border-radius: 0 0 6px 6px;
+  border-top: 1px solid rgba(150, 205, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border-radius: var(--win-body-radius);
 }
 
 .win-hero-left {
@@ -814,16 +896,19 @@ input:focus-visible {
 .win-hero-avatar-img {
   width: clamp(110px, 9vw, 130px);
   height: clamp(140px, 12vw, 165px);
-  border-radius: 6px;
+  border-radius: 10px;
   object-fit: cover;
   object-position: center top;
-  border: 2px solid var(--surface-border);
-  // box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  padding: 3px;
+  background: linear-gradient(180deg, #ffffff 0%, #cce6ff 100%);
+  border: 1px solid var(--surface-border);
+  box-shadow: 0 6px 18px rgba(10, 56, 120, 0.20), inset 0 1px 0 #ffffff;
 }
 
 [data-theme="dark"] .win-hero-avatar-img {
+  background: linear-gradient(180deg, rgba(165, 220, 255, 0.42) 0%, rgba(36, 68, 118, 0.55) 100%);
   border-color: var(--win-accent-border);
-  // box-shadow: 0 0 8px rgba(75, 147, 209, 0.2);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55), 0 0 14px rgba(64, 168, 255, 0.22);
 }
 
 .win-hero-info {
@@ -880,17 +965,29 @@ input:focus-visible {
   justify-content: center;
   width: 38px;
   height: 38px;
-  border-radius: 4px;
-  background: var(--surface-raised);
+  border-radius: 7px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(232, 244, 255, 0.72) 100%);
   border: 1px solid var(--surface-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 3px rgba(14, 68, 138, 0.10);
   color: var(--text-secondary);
-  transition: all 0.15s ease;
+  transition: all 0.18s ease;
 
   &:hover {
     color: var(--win-accent);
     border-color: var(--win-accent-border);
-    background: var(--win-accent-light);
+    background: linear-gradient(180deg, #ffffff 0%, rgba(218, 238, 255, 0.92) 100%);
+    box-shadow: inset 0 1px 0 #ffffff, 0 3px 10px rgba(0, 118, 230, 0.22);
     transform: translateY(-1px);
+  }
+}
+
+[data-theme="dark"] .win-social-btn {
+  background: linear-gradient(180deg, rgba(56, 78, 118, 0.65) 0%, rgba(30, 44, 72, 0.75) 100%);
+  box-shadow: inset 0 1px 0 rgba(180, 222, 255, 0.18), 0 2px 6px rgba(0, 0, 0, 0.35);
+
+  &:hover {
+    background: linear-gradient(180deg, rgba(76, 110, 168, 0.78) 0%, rgba(42, 66, 108, 0.85) 100%);
+    box-shadow: inset 0 1px 0 rgba(200, 232, 255, 0.3), 0 0 12px rgba(75, 147, 209, 0.35);
   }
 }
 
@@ -900,23 +997,50 @@ input:focus-visible {
 }
 
 .win-btn-primary {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.45rem 1rem;
-  border-radius: 4px;
-  background: var(--win-accent);
+  padding: 0.48rem 1.05rem;
+  border-radius: 7px;
+  background: linear-gradient(180deg, #5BB4FF 0%, #1F84E8 49%, #0E6CD0 51%, #2B92F2 100%);
   color: #FFFFFF;
   font-size: 0.85rem;
   font-weight: 600;
-  transition: all 0.15s ease;
+  text-shadow: 0 1px 1px rgba(0, 42, 96, 0.35);
+  transition: all 0.18s ease;
   box-shadow: var(--shadow-btn);
-  border: 1px solid rgba(0,0,0,0.15);
+  border: 1px solid rgba(14, 92, 184, 0.65);
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    right: 2px;
+    height: 46%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.08) 100%);
+    border-radius: 5px 5px 12px 12px;
+    pointer-events: none;
+  }
 
   &:hover {
-    background: var(--win-accent-hover);
+    background: linear-gradient(180deg, #74C2FF 0%, #2C92F2 49%, #1678DE 51%, #3DA0FA 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 4px 14px rgba(0, 120, 240, 0.38);
     transform: translateY(-1px);
     color: #FFFFFF;
+  }
+}
+
+[data-theme="dark"] .win-btn-primary {
+  background: linear-gradient(180deg, #4AB2FF 0%, #1D75D8 49%, #0F54AE 51%, #2682E4 100%);
+  border-color: rgba(130, 200, 255, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 2px 10px rgba(0, 120, 255, 0.35);
+
+  &:hover {
+    background: linear-gradient(180deg, #6EC4FF 0%, #2B88EB 49%, #1666CA 51%, #3A96F5 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 0 16px rgba(64, 178, 255, 0.55);
   }
 }
 
@@ -924,19 +1048,31 @@ input:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.45rem 1rem;
-  border-radius: 4px;
-  background: var(--surface-raised);
+  padding: 0.48rem 1.05rem;
+  border-radius: 7px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(226, 240, 255, 0.76) 100%);
   color: var(--text-primary);
   border: 1px solid var(--surface-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 1px 3px rgba(14, 68, 138, 0.10);
   font-size: 0.85rem;
   font-weight: 500;
-  transition: all 0.15s ease;
+  transition: all 0.18s ease;
 
   &:hover {
-    background: var(--surface-hover);
+    background: linear-gradient(180deg, #ffffff 0%, rgba(214, 236, 255, 0.92) 100%);
     border-color: var(--win-accent-border);
+    box-shadow: inset 0 1px 0 #ffffff, 0 3px 10px rgba(0, 118, 230, 0.18);
     transform: translateY(-1px);
+  }
+}
+
+[data-theme="dark"] .win-btn-secondary {
+  background: linear-gradient(180deg, rgba(56, 78, 118, 0.65) 0%, rgba(30, 44, 72, 0.75) 100%);
+  box-shadow: inset 0 1px 0 rgba(180, 222, 255, 0.18), 0 2px 6px rgba(0, 0, 0, 0.35);
+
+  &:hover {
+    background: linear-gradient(180deg, rgba(76, 110, 168, 0.78) 0%, rgba(42, 66, 108, 0.85) 100%);
+    box-shadow: inset 0 1px 0 rgba(200, 232, 255, 0.3), 0 0 12px rgba(75, 147, 209, 0.3);
   }
 }
 
@@ -1035,10 +1171,11 @@ input:focus-visible {
   gap: 0.35rem;
   font-size: 0.78rem;
   font-weight: 500;
-  padding: 0.25rem 0.65rem;
-  border-radius: 3px;
-  background: var(--surface-raised);
-  border: 1px solid var(--surface-border-light);
+  padding: 0.26rem 0.72rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(226, 241, 255, 0.78) 100%);
+  border: 1px solid var(--surface-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 1px 2px rgba(14, 68, 138, 0.08);
   color: var(--text-secondary);
 
   svg {
@@ -1047,22 +1184,28 @@ input:focus-visible {
   }
 }
 
+[data-theme="dark"] .win-tag {
+  background: linear-gradient(180deg, rgba(46, 68, 104, 0.75) 0%, rgba(22, 34, 56, 0.85) 100%);
+  border-color: rgba(125, 195, 255, 0.28);
+  box-shadow: inset 0 1px 0 rgba(180, 222, 255, 0.18), 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
 /* Skills Card */
 .win-tab-bar {
   display: flex;
-  gap: 0;
+  gap: 4px;
   margin-bottom: 0.75rem;
-  border-bottom: 1px solid var(--surface-border-light);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 .win-tab-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  padding: 0.4rem 0.75rem;
+  padding: 0.42rem 0.85rem;
   border: 1px solid transparent;
   border-bottom: none;
-  border-radius: 4px 4px 0 0;
+  border-radius: 7px 7px 0 0;
   background: transparent;
   color: var(--text-muted);
   font-size: 0.78rem;
@@ -1074,20 +1217,30 @@ input:focus-visible {
 
   &:hover {
     color: var(--text-primary);
-    background: var(--surface-hover);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.75) 0%, rgba(226, 241, 255, 0.5) 100%);
   }
 
   &.active {
-    background: var(--win-body-bg);
-    color: var(--text-primary);
-    border-color: var(--surface-border-light);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, var(--win-body-bg) 100%);
+    color: var(--win-accent);
+    border-color: var(--surface-border);
     border-bottom: 1px solid var(--win-body-bg);
+    box-shadow: inset 0 1px 0 #ffffff;
   }
 }
 
-[data-theme="dark"] .win-tab-btn.active {
-  background: var(--win-body-bg);
-  border-bottom-color: var(--win-body-bg);
+[data-theme="dark"] .win-tab-btn {
+  &:hover {
+    background: linear-gradient(180deg, rgba(58, 84, 128, 0.45) 0%, rgba(24, 36, 58, 0.35) 100%);
+  }
+
+  &.active {
+    background: linear-gradient(180deg, rgba(48, 76, 122, 0.78) 0%, var(--win-body-bg) 100%);
+    color: #82C8FF;
+    border-color: var(--win-accent-border);
+    border-bottom-color: var(--win-body-bg);
+    box-shadow: inset 0 1px 0 rgba(180, 222, 255, 0.25);
+  }
 }
 
 .win-tab-counter {
@@ -1108,17 +1261,29 @@ input:focus-visible {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 0.7rem 0.4rem;
-  border-radius: 4px;
-  background: var(--surface-raised);
+  padding: 0.72rem 0.4rem;
+  border-radius: 8px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.86) 0%, rgba(232, 244, 255, 0.68) 100%);
   border: 1px solid var(--surface-border-light);
-  transition: all 0.15s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 3px rgba(14, 68, 138, 0.06);
+  transition: all 0.18s ease;
   text-align: center;
 
   &:hover {
-    background: var(--surface-hover);
+    background: linear-gradient(180deg, #ffffff 0%, rgba(220, 240, 255, 0.92) 100%);
     border-color: var(--win-accent-border);
-    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 #ffffff, 0 4px 12px rgba(0, 118, 230, 0.16);
+    transform: translateY(-2px);
+  }
+}
+
+[data-theme="dark"] .win-skill-item {
+  background: linear-gradient(180deg, rgba(36, 52, 82, 0.72) 0%, rgba(20, 30, 50, 0.82) 100%);
+  box-shadow: inset 0 1px 0 rgba(165, 215, 255, 0.14), 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  &:hover {
+    background: linear-gradient(180deg, rgba(52, 76, 118, 0.85) 0%, rgba(28, 44, 72, 0.9) 100%);
+    box-shadow: inset 0 1px 0 rgba(195, 232, 255, 0.28), 0 0 14px rgba(75, 165, 255, 0.25);
   }
 }
 
@@ -1293,10 +1458,11 @@ input:focus-visible {
   font-size: 0.7rem;
   font-weight: 500;
   color: var(--text-secondary);
-  background: var(--win-body-bg);
-  padding: 0.12rem 0.45rem;
-  border-radius: 3px;
-  border: 1px solid var(--surface-border-light);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(226, 240, 255, 0.75) 100%);
+  padding: 0.14rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--surface-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
   white-space: nowrap;
 
   svg {
@@ -1305,18 +1471,28 @@ input:focus-visible {
 }
 
 [data-theme="dark"] .win-badge {
-  background: var(--surface-sunken);
+  background: linear-gradient(180deg, rgba(46, 66, 100, 0.75) 0%, rgba(22, 34, 54, 0.85) 100%);
+  border-color: rgba(125, 195, 255, 0.24);
+  box-shadow: inset 0 1px 0 rgba(180, 222, 255, 0.16);
 }
 
 .win-badge-accent {
   color: var(--win-accent);
-  background: var(--win-accent-light);
+  background: linear-gradient(180deg, rgba(225, 243, 255, 0.95) 0%, rgba(196, 228, 255, 0.85) 100%);
   border-color: var(--win-accent-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
   font-weight: 600;
 
   svg {
     color: var(--win-accent);
   }
+}
+
+[data-theme="dark"] .win-badge-accent {
+  color: #82C8FF;
+  background: linear-gradient(180deg, rgba(54, 118, 198, 0.55) 0%, rgba(26, 68, 128, 0.65) 100%);
+  border-color: rgba(110, 190, 255, 0.42);
+  box-shadow: inset 0 1px 0 rgba(195, 232, 255, 0.28);
 }
 
 .win-timeline-company {
@@ -1358,6 +1534,17 @@ input:focus-visible {
   color: var(--text-muted);
   line-height: 1.45;
   margin-top: 0.35rem;
+}
+
+.win-timeline-list {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-top: 0.4rem;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
 }
 
 /* ============================================================
@@ -1469,7 +1656,6 @@ input:focus-visible {
 .win-project-browser-bar {
   height: 24px;
   background: rgba(18, 24, 38, 0.96);
-  backdrop-filter: blur(8px);
   display: flex;
   align-items: center;
   padding: 0 8px;
@@ -1569,12 +1755,19 @@ input:focus-visible {
   font-weight: 500;
 }
 
+.win-project-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
 .win-project-name {
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.25rem;
 }
 
 .win-project-info {
@@ -1669,11 +1862,16 @@ input:focus-visible {
 /* ============================================================
    GITHUB REPOS (keep compatible with existing GitHubRepos.jsx)
    ============================================================ */
+.win-repos-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
 .repos-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 0.75rem;
-  padding: 1.25rem 1.5rem;
 }
 
 .repo-mini-card {
@@ -2032,8 +2230,10 @@ input:focus-visible {
   display: flex;
   align-items: center;
   background: var(--taskbar-bg);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
   border-bottom: 1px solid var(--taskbar-border-top);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 3px 16px rgba(10, 56, 120, 0.22);
   z-index: 9999;
   padding: 0 2px;
   gap: 0;
@@ -2097,7 +2297,21 @@ input:focus-visible {
   position: relative;
   top: 0;
   bottom: auto;
+  overflow: hidden;
   animation: orbGlow 3s ease-in-out infinite;
+
+  /* 2000s 3D Glass Orb Top Dome Reflection */
+  &::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 4px;
+    right: 4px;
+    height: 46%;
+    border-radius: 50% 50% 40% 40%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0.12) 100%);
+    pointer-events: none;
+  }
 
   .start-btn-text {
     display: none;

@@ -131,7 +131,7 @@ const BentoGrid = ({
       {repos?.show && (
         <WinWindow
           id="repos"
-          title={language === "th" ? "คลังโค้ด GitHub (Repositories)" : "GitHub Repositories"}
+          title={strings.repos?.title || (language === "th" ? "โปรเจกต์บน GitHub" : "GitHub Repositories")}
           icon={<Github size={14} />}
           isActive={activeWindow === "repos"}
           onFocus={focusWindow}
@@ -147,7 +147,7 @@ const BentoGrid = ({
       {getInTouch?.show && (
         <WinWindow
           id="contact"
-          title={language === "th" ? "ติดต่อฉัน (Contact)" : "Contact Me"}
+          title={strings.contact?.title || (language === "th" ? "ติดต่อ" : "Contact")}
           icon={<Mail size={14} />}
           isActive={activeWindow === "contact"}
           onFocus={focusWindow}

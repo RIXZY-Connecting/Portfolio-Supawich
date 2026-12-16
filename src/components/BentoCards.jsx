@@ -19,7 +19,6 @@ import {
   Building2,
   Code,
   Palette,
-  Camera,
   Film,
   Github,
   Linkedin,
@@ -102,10 +101,6 @@ export const AboutCard = ({ about }) => {
         <span className="win-tag">
           <Palette size={14} />
           {tAbout.tags?.uiUx || "UI / UX Design"}
-        </span>
-        <span className="win-tag">
-          <Camera size={14} />
-          {tAbout.tags?.photography || "Photography"}
         </span>
         {tAbout.tags?.mediaEditing && (
           <span className="win-tag">
@@ -261,9 +256,15 @@ export const ExperienceCard = ({ experiences }) => {
                       )}
                     </div>
                   )}
-                  {exp.description && (
+                  {Array.isArray(exp.description) ? (
+                    <ul className="win-timeline-list">
+                      {exp.description.map((line, dIdx) => (
+                        <li key={dIdx}>{line}</li>
+                      ))}
+                    </ul>
+                  ) : exp.description ? (
                     <p className="win-timeline-desc">{exp.description}</p>
-                  )}
+                  ) : null}
                 </div>
               </div>
             </div>
@@ -403,34 +404,22 @@ export const FeaturedProjectsCard = ({ ryuprojects }) => {
                   </div>
                 )}
 
-                <h3 className="win-project-name">{proj.name}</h3>
+                <div className="win-project-title-row">
+                  <h3 className="win-project-name">{proj.name}</h3>
+                  {proj.badge && (
+                    <span className="win-badge win-badge-accent">{proj.badge}</span>
+                  )}
+                </div>
                 <p className="win-project-info">{proj.info}</p>
 
                 {proj.highlights && proj.highlights.length > 0 && (
                   <ul className="win-project-highlights">
-                    {proj.highlights.map((item, hIdx) => {
-                      const hasDash = item.includes("—");
-                      const parts = hasDash ? item.split("—") : [item];
-
-                      return (
-                        <li key={hIdx} className="win-project-highlight-item">
-                          <span className="win-highlight-dot">•</span>
-                          <span className="win-highlight-text">
-                            {hasDash ? (
-                              <>
-                                <strong className="win-highlight-lead">
-                                  {parts[0].trim()}
-                                </strong>
-                                <span className="win-highlight-dash"> — </span>
-                                {parts.slice(1).join("—").trim()}
-                              </>
-                            ) : (
-                              item
-                            )}
-                          </span>
-                        </li>
-                      );
-                    })}
+                    {proj.highlights.map((item, hIdx) => (
+                      <li key={hIdx} className="win-project-highlight-item">
+                        <span className="win-highlight-dot">•</span>
+                        <span className="win-highlight-text">{item}</span>
+                      </li>
+                    ))}
                   </ul>
                 )}
 

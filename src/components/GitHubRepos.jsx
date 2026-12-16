@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useCallback } from "react";
-import { useLanguage } from "../context/LanguageContext";
 import { Github, ExternalLink, Star, GitFork } from "lucide-react";
 
 const langColors = {
@@ -16,7 +15,6 @@ const langColors = {
 };
 
 const GitHubRepos = ({ reposConfig }) => {
-  const { strings } = useLanguage();
   const [repoList, setRepoList] = useState([]);
   const [loading, setLoading] = useState(true);
 
@@ -65,28 +63,22 @@ const GitHubRepos = ({ reposConfig }) => {
   if (!reposConfig.show) return null;
 
   return (
-    <div className="bento-card card-col-12">
-      <div className="card-header-clean">
-        <div className="card-title-group">
-          <span className="card-icon-badge">
-            <Github size={18} />
-          </span>
-          <h2 className="card-title">{strings.repos?.title || "GitHub Repositories"}</h2>
-        </div>
+    <div className="win-card-content">
+      <div className="win-repos-bar">
         <a
           href={`https://github.com/${reposConfig.gitHubUsername}`}
           target="_blank"
           rel="noreferrer noopener"
-          className="card-badge"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', color: 'var(--win-accent)' }}
+          className="win-badge win-badge-accent"
         >
+          <Github size={12} />
           <span>@{reposConfig.gitHubUsername}</span>
           <ExternalLink size={11} />
         </a>
       </div>
 
       {loading ? (
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '0.85rem' }} aria-busy="true">
+        <div className="repos-container" aria-busy="true">
           {[1, 2].map((n) => (
             <div key={n} style={{ height: 110, borderRadius: '4px', background: 'var(--surface-raised)', opacity: 0.6 }} />
           ))}
