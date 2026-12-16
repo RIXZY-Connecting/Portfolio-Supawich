@@ -1,5 +1,7 @@
 import React from "react";
+import { Minus, Square } from "lucide-react";
 import { useScrollReveal } from "../hooks/useScrollReveal";
+import { useLanguage } from "../context/LanguageContext";
 
 /**
  * WinWindow — Reusable Windows-style window wrapper.
@@ -17,13 +19,21 @@ const WinWindow = ({
   zIndex = 10,
   className = "",
   revealDelay = 0,
+  isMinimized = false,
+  onMinimize,
+  onRestore,
 }) => {
   const revealRef = useScrollReveal({ threshold: 0.06 });
+  const { language } = useLanguage();
+  const bodyId = `${id}-body`;
+  const label = isMinimized
+    ? language === "th" ? `ขยาย ${title}` : `Restore ${title}`
+    : language === "th" ? `ย่อ ${title}` : `Minimize ${title}`;
 
   return (
     <div
       ref={revealRef}
-      className={`win-window win-scroll-reveal ${className}`}
+      className={`win-window win-scroll-reveal ${isMinimized ? "is-minimized" : ""} ${className}`}
       style={{ zIndex, transitionDelay: `${revealDelay}ms` }}
       onMouseDown={() => onFocus?.(id)}
       id={id}
@@ -42,10 +52,26 @@ const WinWindow = ({
           )}
           <h2 className="win-titlebar-text">{title}</h2>
         </div>
+        {onMinimize && (
+          <div className="win-titlebar-controls">
+            <button
+              type="button"
+              className="win-ctrl-btn"
+              onMouseDown={(e) => e.stopPropagation()}
+              onClick={() => (isMinimized ? onRestore(id) : onMinimize(id))}
+              aria-expanded={!isMinimized}
+              aria-controls={bodyId}
+              aria-label={label}
+              title={label}
+            >
+              {isMinimized ? <Square size={9} strokeWidth={2.5} /> : <Minus size={11} strokeWidth={3} />}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Window Body */}
-      <div className="win-body">
+      <div className="win-body" id={bodyId} hidden={isMinimized}>
         {children}
       </div>
     </div>

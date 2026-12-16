@@ -78,9 +78,11 @@ const WinTaskbar = ({
     return () => observer.disconnect();
   }, []);
 
-  const { windows } = windowManager;
+  const { windows, restoreWindow } = windowManager;
 
   const handleTaskClick = (id) => {
+    // A taskbar click brings a minimized window back, like Windows does
+    restoreWindow(id);
     const el = document.getElementById(id);
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });

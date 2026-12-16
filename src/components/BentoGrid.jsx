@@ -35,7 +35,19 @@ const BentoGrid = ({
     activeWindow,
     focusWindow,
     getZIndex,
+    minimizedWindows,
+    minimizeWindow,
+    restoreWindow,
   } = windowManager;
+
+  const winProps = (id) => ({
+    isActive: activeWindow === id,
+    onFocus: focusWindow,
+    zIndex: getZIndex(id),
+    isMinimized: minimizedWindows.includes(id),
+    onMinimize: minimizeWindow,
+    onRestore: restoreWindow,
+  });
 
   return (
     <section className="win-content-area">
@@ -49,9 +61,7 @@ const BentoGrid = ({
             id="about"
             title={strings.about?.title || (language === "th" ? "เกี่ยวกับฉัน" : "About Me")}
             icon={<User size={14} />}
-            isActive={activeWindow === "about"}
-            onFocus={focusWindow}
-            zIndex={getZIndex("about")}
+            {...winProps("about")}
             revealDelay={0}
           >
             <AboutCard about={about} />
@@ -64,9 +74,7 @@ const BentoGrid = ({
             id="skills"
             title={strings.skills?.title || (language === "th" ? "ทักษะและความสามารถ" : "Technical Skills")}
             icon={<Cpu size={14} />}
-            isActive={activeWindow === "skills"}
-            onFocus={focusWindow}
-            zIndex={getZIndex("skills")}
+            {...winProps("skills")}
             revealDelay={120}
           >
             <SkillsCard skills={skills} />
@@ -84,9 +92,7 @@ const BentoGrid = ({
             id="experience"
             title={strings.experience?.title || (language === "th" ? "ประสบการณ์การทำงาน" : "Work Experience")}
             icon={<Briefcase size={14} />}
-            isActive={activeWindow === "experience"}
-            onFocus={focusWindow}
-            zIndex={getZIndex("experience")}
+            {...winProps("experience")}
             revealDelay={0}
           >
             <ExperienceCard experiences={experiences} />
@@ -99,9 +105,7 @@ const BentoGrid = ({
             id="education"
             title={strings.education?.title || (language === "th" ? "ประวัติการศึกษา" : "Education")}
             icon={<GraduationCap size={14} />}
-            isActive={activeWindow === "education"}
-            onFocus={focusWindow}
-            zIndex={getZIndex("education")}
+            {...winProps("education")}
             revealDelay={120}
           >
             <EducationCard education={education} />
@@ -117,9 +121,7 @@ const BentoGrid = ({
           id="projects"
           title={strings.projects?.title || (language === "th" ? "ผลงานเด่น" : "Featured Projects")}
           icon={<FolderGit2 size={14} />}
-          isActive={activeWindow === "projects"}
-          onFocus={focusWindow}
-          zIndex={getZIndex("projects")}
+          {...winProps("projects")}
         >
           <FeaturedProjectsCard ryuprojects={ryuprojects} />
         </WinWindow>
@@ -133,9 +135,7 @@ const BentoGrid = ({
           id="repos"
           title={strings.repos?.title || (language === "th" ? "โปรเจกต์บน GitHub" : "GitHub Repositories")}
           icon={<Github size={14} />}
-          isActive={activeWindow === "repos"}
-          onFocus={focusWindow}
-          zIndex={getZIndex("repos")}
+          {...winProps("repos")}
         >
           <GitHubRepos reposConfig={repos} />
         </WinWindow>
@@ -149,9 +149,7 @@ const BentoGrid = ({
           id="contact"
           title={strings.contact?.title || (language === "th" ? "ติดต่อ" : "Contact")}
           icon={<Mail size={14} />}
-          isActive={activeWindow === "contact"}
-          onFocus={focusWindow}
-          zIndex={getZIndex("contact")}
+          {...winProps("contact")}
         >
           <ContactCard getInTouch={getInTouch} />
         </WinWindow>
