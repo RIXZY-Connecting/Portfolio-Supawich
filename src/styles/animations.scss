@@ -26,16 +26,33 @@
   }
 }
 
-/* Start Menu slide up */
-@keyframes startMenuSlide {
+/* Start Menu drop in */
+@keyframes startMenuDrop {
   0% {
     opacity: 0;
-    transform: translateY(20px) scale(0.96);
+    transform: translateY(-12px) scale(0.96);
   }
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
   }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.win-hero-enter {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+.start-menu-enter {
+  animation: startMenuDrop 0.18s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.start-menu-backdrop-enter {
+  animation: fadeIn 0.15s ease-out both;
 }
 
 /* Desktop icon click bounce */

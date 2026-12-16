@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <!-- Outer chrome bezel -->
+    <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8f6ff"/>
+      <stop offset="50%" stop-color="#8ec5f8"/>
+      <stop offset="100%" stop-color="#205295"/>
+    </linearGradient>
+
+    <!-- Frutiger Aero sky-to-aqua-to-cobalt sphere -->
+    <radialGradient id="orbBg" cx="50%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#9bf2ff"/>
+      <stop offset="35%" stop-color="#22a6ff"/>
+      <stop offset="72%" stop-color="#0b5fd1"/>
+      <stop offset="100%" stop-color="#042b6b"/>
+    </radialGradient>
+
+    <!-- Bottom aqua caustic glow -->
+    <radialGradient id="caustic" cx="50%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#56ffe0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#56ffe0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Top glossy dome reflection -->
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Inner emblem shine -->
+    <linearGradient id="emblem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbeeff"/>
+    </linearGradient>
+
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-color="#021942" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Outer chrome ring -->
+  <circle cx="32" cy="32" r="30" fill="url(#bezel)"/>
+
+  <!-- Main Aero glass orb -->
+  <circle cx="32" cy="32" r="27.5" fill="url(#orbBg)"/>
+
+  <!-- Bottom aqua caustic -->
+  <circle cx="32" cy="32" r="27" fill="url(#caustic)"/>
+
+  <!-- 2000s 4-pane Aero window emblem -->
+  <g filter="url(#dropShadow)" fill="url(#emblem)">
+    <path d="M18 22.5c4.2-2.2 8.8-2.2 12.6-.3v10.1c-3.8-1.9-8.4-1.9-12.6.3V22.5z"/>
+    <path d="M33.4 22.2c3.8 1.9 8.4 1.9 12.6-.3v10.1c-4.2 2.2-8.8 2.2-12.6.3V22.2z"/>
+    <path d="M18 35.1c4.2-2.2 8.8-2.2 12.6-.3v10.1c-3.8-1.9-8.4-1.9-12.6.3V35.1z"/>
+    <path d="M33.4 34.8c3.8 1.9 8.4 1.9 12.6-.3v10.1c-4.2 2.2-8.8 2.2-12.6.3V34.8z"/>
+  </g>
+
+  <!-- Top glossy dome highlight -->
+  <ellipse cx="32" cy="17.5" rx="20.5" ry="11.5" fill="url(#gloss)"/>
+
+  <!-- Subtle inner specular rim -->
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

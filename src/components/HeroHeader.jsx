@@ -1,5 +1,4 @@
 import React from "react";
-import { motion } from "framer-motion";
 import { useLanguage } from "../context/LanguageContext";
 import { Github, Linkedin, Download, Send, Globe, Monitor } from "lucide-react";
 
@@ -14,12 +13,7 @@ const HeroHeader = ({ mainBody, about }) => {
 
   return (
     <section className="win-hero-section">
-      <motion.div
-        className="win-hero-card"
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.35, ease: "easeOut" }}
-      >
+      <div className="win-hero-card win-hero-enter">
         {/* XP/Win7 Title Bar */}
         <div className="win-hero-titlebar">
           <div className="win-titlebar-left">
@@ -131,7 +125,7 @@ const HeroHeader = ({ mainBody, about }) => {
             </div>
           </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 };

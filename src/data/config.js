@@ -9,7 +9,7 @@ const mainBody = {
   lastName: "Sriviboonruttana",
   nickname: "RYU",
   title: "Frontend Developer & IT Support",
-  bio: "Frontend Developer specializing in React, Next.js, and TypeScript with AI-assisted workflows and backend collaboration (Spring Boot, Supabase, PostgreSQL). Skilled in IT Support & Helpdesk, including PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration.",
+  bio: "Frontend developer with 1 year and 10 months of production Cloud ERP experience. Builds web and mobile apps with React, Next.js, and TypeScript, backed by hands-on IT support and basic server administration.",
   icons: [
     {
       name: "GitHub",
@@ -31,7 +31,6 @@ const about = {
   message:
     "My name is Supawich (RYU). I graduated from King Mongkut's University of Technology North Bangkok with a degree in Electronic Computer Technology.\n\nI specialize primarily in Frontend Development, crafting high-performance, responsive web & mobile applications with React, Next.js, TypeScript, and React Native.\n\nI actively integrate AI-assisted workflows to accelerate delivery, leveraging solid engineering fundamentals to architect solutions and engineer precise prompts. Experienced in collaborating alongside backend teams (Spring Boot, Supabase, PostgreSQL), I ensure seamless REST API integration and reliable execution.\n\nAdditionally, I bring practical IT Support & Helpdesk experience along with foundational hardware knowledge—ranging from PC maintenance, Windows Server setup, and Virtual Machine (VM) configuration to basic server administration for the company I previously worked at—giving me a well-rounded understanding of both user-facing applications and IT infrastructure.",
   resume: null, // Temporarily disabled while updating
-  transcript: new URL("./transcript.pdf", import.meta.url).href,
 };
 
 const repos = {
@@ -74,7 +73,7 @@ const education = {
       institution: "King Mongkut's University of Technology North Bangkok",
       role: "Bachelor's Degree",
       department: "Electronics Computer Technology",
-      companylogo: new URL('../assets/img/logo_kmutnb.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/logo_kmutnb.webp', import.meta.url).href,
       date: "2022 – 2026",
       gpa: "2.85",
     },
@@ -82,7 +81,7 @@ const education = {
       institution: "Chanthaburi Technical College",
       role: "High Vocational Certificate",
       department: "Computer Technology",
-      companylogo: new URL('../assets/img/logo_technic.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/logo_technic.webp', import.meta.url).href,
       date: "2020 – 2022",
       gpa: "3.69",
     },
@@ -90,7 +89,7 @@ const education = {
       institution: "Chanthaburi Technical College",
       role: "Vocational Certificate",
       department: "Computer Technical",
-      companylogo: new URL('../assets/img/logo_technic.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/logo_technic.webp', import.meta.url).href,
       date: "2017 – 2020",
       gpa: "3.62",
     },
@@ -104,7 +103,7 @@ const experiences = {
     {
       role: "Frontend Developer",
       company: "Laconic Cloud ERP",
-      companylogo: new URL('../assets/img/laconic_fed.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/laconic_fed.webp', import.meta.url).href,
       date: "May 2024 – Feb 2026",
       duration: "1 yr 10 mos",
       type: "Full-time · On-site",
@@ -114,7 +113,7 @@ const experiences = {
     {
       role: "IT Support & Network",
       company: "Chanthaburi Technical College",
-      companylogo: new URL('../assets/img/logo_technic_Inf.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/logo_technic_Inf.webp', import.meta.url).href,
       date: "June – July 2021",
       duration: "2 mos",
       description: "Administered local campus network infrastructure, configured hardware peripherals, and delivered fast technical support across departments.",
@@ -122,7 +121,7 @@ const experiences = {
     {
       role: "Computer Technician",
       company: "Advice IT Infinite Chanthaburi",
-      companylogo: new URL('../assets/img/logo_advice_its.png', import.meta.url).href,
+      companylogo: new URL('../assets/img/logo_advice_its.webp', import.meta.url).href,
       date: "Sep 2018 – Mar 2019",
       duration: "7 mos",
       description: "Diagnosed PC system faults, assembled custom high-performance builds, and performed hardware/software repairs for retail clients.",
@@ -151,7 +150,7 @@ const ryuprojects = {
       url: "https://chprolling.com",
     },
     {
-      img: new URL('../assets/img/ProjectGraduate.PNG', import.meta.url).href,
+      img: new URL('../assets/img/ProjectGraduate.webp', import.meta.url).href,
       name: "GRPlan",
       badge: "โปรเจกต์จบ",
       tag: "React Native · Spring Boot · PostgreSQL",
@@ -168,7 +167,7 @@ const ryuprojects = {
     {
       img: new URL('../assets/img/ReactPortfolioProject.webp', import.meta.url).href,
       name: "Portfolio Website (2024)",
-      tag: "React · Node.js · MongoDB",
+      tag: "React · SCSS · i18n",
       orientation: "landscape",
       info: "เว็บไซต์พอร์ตโฟลิโอแสดงผลงาน พัฒนาด้วย React และ SCSS รองรับการแสดงผลทุกขนาดหน้าจอและระบบสลับภาษา",
       url: "https://github.com/RIXZY-Connecting",
@@ -235,8 +234,8 @@ const ryuskills = {
         { img: new URL('../assets/img/skills/canva.webp', import.meta.url).href, text: "Canva" },
         { img: new URL('../assets/img/skills/capcut.webp', import.meta.url).href, text: "CapCut" },
         { img: new URL('../assets/img/skills/vegas.webp', import.meta.url).href, text: "Sony Vegas" },
-        { img: new URL('../assets/img/skills/premiere.webp', import.meta.url).href, text: "Premiere Pro" },
-        { img: new URL('../assets/img/skills/aftereffects.webp', import.meta.url).href, text: "After Effects" },
+        // { img: new URL('../assets/img/skills/premiere.webp', import.meta.url).href, text: "Premiere Pro" },
+        // { img: new URL('../assets/img/skills/aftereffects.webp', import.meta.url).href, text: "After Effects" },
       ],
     },
   ],

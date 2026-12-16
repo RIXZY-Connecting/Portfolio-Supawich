@@ -1,5 +1,4 @@
 import React, { useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import { useLanguage } from "../context/LanguageContext";
 import {
   User,
@@ -43,31 +42,19 @@ const StartMenu = ({ isOpen, onClose, onOpenWindow, profileImage, profileName })
     onClose?.();
     const el = document.getElementById(id);
     if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
 
-  return (
-    <AnimatePresence>
-      {isOpen && (
-        <>
-          {/* Backdrop */}
-          <motion.div
-            className="start-menu-backdrop"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={onClose}
-          />
+  if (!isOpen) return null;
 
-          {/* Start Menu Panel */}
-          <motion.div
-            className="start-menu"
-            initial={{ opacity: 0, y: -16, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -16, scale: 0.96 }}
-            transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-          >
+  return (
+    <>
+      {/* Backdrop */}
+      <div className="start-menu-backdrop start-menu-backdrop-enter" onClick={onClose} />
+
+      {/* Start Menu Panel */}
+      <div className="start-menu start-menu-enter">
             {/* User Banner */}
             <div className="start-menu-user">
               {profileImage && (
@@ -143,11 +130,9 @@ const StartMenu = ({ isOpen, onClose, onOpenWindow, profileImage, profileName })
                 <LogOut size={14} />
                 <span>{language === "th" ? "ปิดเมนู" : "Log Off"}</span>
               </button>
-            </div>
-          </motion.div>
-        </>
-      )}
-    </AnimatePresence>
+        </div>
+      </div>
+    </>
   );
 };
 

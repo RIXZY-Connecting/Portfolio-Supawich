@@ -1,5 +1,4 @@
 import React from "react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
 import {
   navBar,
   mainBody,
@@ -46,25 +45,21 @@ const App = () => {
 
   return (
     <LanguageProvider>
-      <BrowserRouter basename={import.meta.env.BASE_URL || "/"}>
-        <div className="win-desktop-shell" data-theme={theme}>
-          {/* Desktop Wallpaper Background */}
-          <div className="win-wallpaper" aria-hidden="true" />
+      <div className="win-desktop-shell" data-theme={theme}>
+        {/* Desktop Wallpaper Background */}
+        <div className="win-wallpaper" aria-hidden="true" />
 
-          {/* Windows Taskbar / Top Header */}
-          <WinTaskbar
-            theme={theme}
-            toggleTheme={toggleTheme}
-            windowManager={windowManager}
-            profileImage={about.imageLink}
-            profileName={`${mainBody.firstName} ${mainBody.nickname ? `(${mainBody.nickname})` : ""}`}
-          />
+        {/* Windows Taskbar / Top Header */}
+        <WinTaskbar
+          theme={theme}
+          toggleTheme={toggleTheme}
+          windowManager={windowManager}
+          profileImage={about.imageLink}
+          profileName={`${mainBody.firstName} ${mainBody.nickname ? `(${mainBody.nickname})` : ""}`}
+        />
 
-          <Routes>
-            <Route path="/" element={<Home windowManager={windowManager} />} />
-          </Routes>
-        </div>
-      </BrowserRouter>
+        <Home windowManager={windowManager} />
+      </div>
     </LanguageProvider>
   );
 };
