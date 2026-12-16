@@ -21,12 +21,15 @@ const GitHubRepos = ({ reposConfig }) => {
   const fetchRepos = useCallback(async () => {
     try {
       const res = await fetch(
-        `https://api.github.com/users/${reposConfig.gitHubUsername}/repos?sort=updated&per_page=${reposConfig.reposLength || 4}`
+        `https://api.github.com/users/${reposConfig.gitHubUsername}/repos?sort=updated&per_page=30`
       );
       if (!res.ok) throw new Error(`GitHub API ${res.status}`);
       const data = await res.json();
       if (Array.isArray(data)) {
-        setRepoList(data);
+        // Prefer repos that explain themselves; fall back to any own repo
+        const own = data.filter((r) => !r.fork);
+        const described = own.filter((r) => r.description);
+        setRepoList((described.length ? described : own).slice(0, reposConfig.reposLength || 4));
       }
     } catch (err) {
       console.warn("GitHub API fetch fallback:", err.message);
@@ -97,7 +100,7 @@ const GitHubRepos = ({ reposConfig }) => {
                 <span className="repo-name">{repo.name}</span>
                 <ExternalLink size={13} style={{ color: 'var(--text-muted)' }} />
               </div>
-              <p className="repo-desc">{repo.description || "No description provided."}</p>
+              {repo.description && <p className="repo-desc">{repo.description}</p>}
               <div className="repo-meta">
                 {repo.language && (
                   <span style={{ display: 'inline-flex', alignItems: 'center' }}>
