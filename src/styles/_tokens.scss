@@ -1,0 +1,318 @@
+/* ============================================================
+   AERO CRYSTAL DOCK — 3-LAYER DESIGN TOKENS
+   Light: Daylight Aero Crystal (Default)
+   Dark:  Bioluminescent Dark Aero
+   ============================================================ */
+
+:root {
+  /* ---- Typography ---- */
+  --font-system: 'Plus Jakarta Sans', 'Prompt', 'IBM Plex Sans Thai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Prompt', 'IBM Plex Sans Thai', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-chrome: 'Plus Jakarta Sans', 'Segoe UI', 'Prompt', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+
+  /* ---- Layout & Rhythm (8px scale) ---- */
+  --container-max: 1120px;
+  --dock-height: 54px;
+  --dock-top: 12px;
+  --dock-offset: calc(var(--dock-height) + var(--dock-top) + 14px);
+  --space-section: 28px;
+  --radius-window: 22px;
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+
+  /* ---- Primitive & Brand Palette (Daylight Frutiger Aero) ---- */
+  --sky-zenith: #1C7CE0;
+  --sky-upper: #49A6F3;
+  --sky-mid: #85CEF9;
+  --sky-horizon: #C9F1FD;
+  --sky-mint: #EAFBF5;
+
+  --aero-green-light: #89EE64;
+  --aero-green-mid: #46BE2E;
+  --aero-green-deep: #258E17;
+
+  --win-accent: #0059C2;
+  --win-accent-hover: #00469E;
+  --win-accent-cyan: #00A8E8;
+  --win-accent-light: rgba(0, 114, 232, 0.10);
+  --win-accent-border: rgba(0, 122, 235, 0.28);
+
+  /* ---- Semantic Text (WCAG AA >= 4.5:1 on Milk Glass) ---- */
+  --text-primary: #071A33;
+  --text-secondary: #223E5E;
+  --text-muted: #466382;
+
+  /* ---- Layer 1: Reading Stage (Aero Milk Glass) ---- */
+  --glass-reading-bg: rgba(247, 252, 255, 0.84);
+  --glass-reading-border: rgba(255, 255, 255, 0.78);
+  --glass-reading-outer-stroke: rgba(24, 118, 214, 0.18);
+  --glass-header-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.74) 0%,
+    rgba(232, 246, 255, 0.50) 52%,
+    rgba(214, 239, 255, 0.40) 100%
+  );
+  --glass-header-border: rgba(28, 128, 224, 0.16);
+
+  /* ---- Layer 2: Interactive Chrome (True Liquid Glass) ---- */
+  --glass-chrome-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.58) 0%,
+    rgba(255, 255, 255, 0.28) 48%,
+    rgba(174, 232, 255, 0.36) 100%
+  );
+  --glass-chrome-border: rgba(255, 255, 255, 0.72);
+  --glass-sheet-bg: rgba(246, 252, 255, 0.88);
+  --glass-rim-top: rgba(255, 255, 255, 0.94);
+  --glass-rim-side: rgba(255, 255, 255, 0.52);
+  --glass-rim-bottom: rgba(14, 100, 198, 0.20);
+  --glass-glint-core: rgba(255, 255, 255, 0.46);
+  --glass-glint-edge: rgba(130, 224, 255, 0.18);
+
+  /* ---- Inner Card Surfaces ---- */
+  --surface-raised: rgba(255, 255, 255, 0.68);
+  --surface-sunken: rgba(212, 237, 255, 0.42);
+  --surface-hover: rgba(255, 255, 255, 0.90);
+  --surface-border: rgba(68, 152, 234, 0.34);
+  --surface-border-light: rgba(42, 134, 224, 0.16);
+
+  /* ---- Droplet & Pill Active Fill ---- */
+  --droplet-bg: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(236, 248, 255, 0.92) 54%,
+    rgba(216, 240, 255, 0.88) 100%
+  );
+  --droplet-border: rgba(255, 255, 255, 0.92);
+  --droplet-shadow:
+    inset 0 1px 0 #FFFFFF,
+    inset 0 -1px 0 rgba(18, 108, 212, 0.18),
+    0 4px 12px rgba(10, 74, 158, 0.14);
+
+  /* ---- Aero Start Orb (Green Crystal Gel) ---- */
+  --orb-bg: radial-gradient(
+    circle at 50% 30%,
+    #B4FA8E 0%,
+    #54CD3A 44%,
+    #2B9B19 78%,
+    #1A6E0E 100%
+  );
+  --orb-hover: radial-gradient(
+    circle at 50% 30%,
+    #C9FFA8 0%,
+    #66DF4A 44%,
+    #35AF22 78%,
+    #207E12 100%
+  );
+  --orb-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.86),
+    inset 0 -3px 6px rgba(18, 92, 12, 0.42),
+    0 4px 14px rgba(38, 168, 26, 0.38),
+    0 1px 3px rgba(12, 66, 12, 0.25);
+
+  /* ---- Primary Aero Gel CTA ---- */
+  --gel-btn-bg: linear-gradient(
+    180deg,
+    #45AAFF 0%,
+    #167AE6 49%,
+    #0C63CA 51%,
+    #248FF6 100%
+  );
+  --gel-btn-hover: linear-gradient(
+    180deg,
+    #60BAFF 0%,
+    #2288F4 49%,
+    #1270DA 51%,
+    #369CFF 100%
+  );
+  --gel-btn-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    inset 0 -1px 0 rgba(6, 52, 118, 0.32),
+    0 6px 18px rgba(12, 102, 214, 0.30);
+
+  /* ---- Elevation Shadows ---- */
+  --shadow-dock:
+    0 12px 34px rgba(10, 68, 146, 0.18),
+    0 2px 8px rgba(10, 68, 146, 0.08);
+  --shadow-window:
+    0 14px 38px rgba(12, 72, 148, 0.12),
+    0 2px 8px rgba(12, 72, 148, 0.05);
+  --shadow-sheet:
+    0 22px 54px rgba(8, 54, 122, 0.22),
+    0 4px 12px rgba(8, 54, 122, 0.10);
+
+  /* ---- Reduced Transparency Solid Fallback ---- */
+  --solid-reading-bg: #F3F9FF;
+  --solid-chrome-bg: #E5F3FF;
+}
+
+/* ============================================================
+   DARK THEME — Bioluminescent Dark Aero
+   ============================================================ */
+[data-theme="dark"] {
+  --sky-zenith: #02060E;
+  --sky-upper: #061326;
+  --sky-mid: #091E3A;
+  --sky-horizon: #0B2C47;
+  --sky-mint: #061A26;
+
+  --aero-green-light: #3BF0B8;
+  --aero-green-mid: #10B981;
+  --aero-green-deep: #067A5B;
+
+  --win-accent: #44C2FF;
+  --win-accent-hover: #74D4FF;
+  --win-accent-cyan: #24E8D5;
+  --win-accent-light: rgba(68, 194, 255, 0.14);
+  --win-accent-border: rgba(96, 204, 255, 0.34);
+
+  --text-primary: #F0F7FF;
+  --text-secondary: #BDD0E6;
+  --text-muted: #849BB6;
+
+  /* Layer 1: Obsidian Smoked Glass */
+  --glass-reading-bg: rgba(10, 18, 32, 0.82);
+  --glass-reading-border: rgba(154, 212, 255, 0.22);
+  --glass-reading-outer-stroke: rgba(68, 194, 255, 0.14);
+  --glass-header-bg: linear-gradient(
+    180deg,
+    rgba(116, 182, 248, 0.16) 0%,
+    rgba(20, 36, 62, 0.56) 52%,
+    rgba(12, 24, 44, 0.64) 100%
+  );
+  --glass-header-border: rgba(140, 205, 255, 0.16);
+
+  /* Layer 2: Obsidian Refractive Liquid Glass */
+  --glass-chrome-bg: linear-gradient(
+    135deg,
+    rgba(32, 54, 86, 0.62) 0%,
+    rgba(14, 24, 42, 0.68) 52%,
+    rgba(12, 42, 66, 0.60) 100%
+  );
+  --glass-chrome-border: rgba(152, 214, 255, 0.30);
+  --glass-sheet-bg: rgba(12, 21, 36, 0.90);
+  --glass-rim-top: rgba(196, 232, 255, 0.42);
+  --glass-rim-side: rgba(150, 212, 255, 0.20);
+  --glass-rim-bottom: rgba(0, 200, 255, 0.18);
+  --glass-glint-core: rgba(120, 220, 255, 0.24);
+  --glass-glint-edge: rgba(36, 232, 213, 0.10);
+
+  --surface-raised: rgba(18, 30, 48, 0.72);
+  --surface-sunken: rgba(7, 13, 24, 0.76);
+  --surface-hover: rgba(26, 44, 70, 0.84);
+  --surface-border: rgba(132, 198, 255, 0.28);
+  --surface-border-light: rgba(142, 202, 255, 0.14);
+
+  --droplet-bg: linear-gradient(
+    180deg,
+    rgba(68, 178, 255, 0.34) 0%,
+    rgba(28, 112, 208, 0.32) 52%,
+    rgba(16, 78, 158, 0.38) 100%
+  );
+  --droplet-border: rgba(142, 216, 255, 0.46);
+  --droplet-shadow:
+    inset 0 1px 0 rgba(210, 240, 255, 0.45),
+    0 4px 14px rgba(0, 170, 255, 0.22);
+
+  /* Glowing Cobalt-Cyan Crystal Start Orb */
+  --orb-bg: radial-gradient(
+    circle at 50% 28%,
+    #AEF0FF 0%,
+    #259BFF 44%,
+    #0E4B94 78%,
+    #06234A 100%
+  );
+  --orb-hover: radial-gradient(
+    circle at 50% 28%,
+    #D0F7FF 0%,
+    #44B4FF 44%,
+    #1866BE 78%,
+    #0A3468 100%
+  );
+  --orb-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.82),
+    inset 0 -3px 6px rgba(4, 24, 56, 0.6),
+    0 0 18px rgba(36, 188, 255, 0.46),
+    0 4px 12px rgba(0, 0, 0, 0.5);
+
+  --gel-btn-bg: linear-gradient(
+    180deg,
+    #4EC0FF 0%,
+    #1984EC 49%,
+    #0E67C8 51%,
+    #2296FA 100%
+  );
+  --gel-btn-hover: linear-gradient(
+    180deg,
+    #70CEFF 0%,
+    #2A96FA 49%,
+    #1877DE 51%,
+    #3AA6FF 100%
+  );
+  --gel-btn-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    0 0 20px rgba(42, 178, 255, 0.30),
+    0 6px 18px rgba(0, 0, 0, 0.45);
+
+  --shadow-dock:
+    0 14px 38px rgba(0, 0, 0, 0.62),
+    0 0 22px rgba(0, 175, 255, 0.12);
+  --shadow-window:
+    0 16px 42px rgba(0, 0, 0, 0.56),
+    0 0 20px rgba(0, 170, 255, 0.08);
+  --shadow-sheet:
+    0 24px 56px rgba(0, 0, 0, 0.72),
+    0 0 28px rgba(0, 180, 255, 0.14);
+
+  --solid-reading-bg: #0E1726;
+  --solid-chrome-bg: #132138;
+}
+
+/* ============================================================
+   THAI TYPOGRAPHY — Prompt priority & zero tone-mark clipping
+   ============================================================ */
+html[lang="th"] {
+  --font-system: 'Prompt', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Prompt', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-chrome: 'Prompt', 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+
+  body {
+    line-height: 1.68;
+    letter-spacing: 0;
+  }
+
+  *,
+  *::before,
+  *::after {
+    letter-spacing: 0;
+  }
+
+  .win-hero-name,
+  .win-hero-title,
+  .win-titlebar-text,
+  .win-project-name,
+  .win-contact-headline,
+  .win-timeline-role {
+    line-height: 1.36;
+  }
+
+  .win-hero-tagline,
+  .win-about-p,
+  .win-timeline-desc,
+  .win-timeline-list,
+  .win-project-info,
+  .win-project-highlight-item {
+    line-height: 1.68;
+  }
+
+  .dock-nav-pill,
+  .win-tab-btn,
+  .win-tag,
+  .win-badge,
+  .win-meta-pill,
+  .win-project-tag {
+    line-height: 1.38;
+  }
+}
