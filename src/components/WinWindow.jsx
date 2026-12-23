@@ -1,80 +1,49 @@
 import React from "react";
-import { Minus, Square } from "lucide-react";
-import { useScrollReveal } from "../hooks/useScrollReveal";
-import { useLanguage } from "../context/LanguageContext";
+import { motion } from "framer-motion";
 
 /**
- * WinWindow — Reusable Windows-style window wrapper.
- * XP mode: gradient blue title bar
- * Win7 Aero mode: glass translucent title bar
- * Uses IntersectionObserver for smooth scroll-reveal animations.
+ * WinWindow — Option A ("Aero Crystal Dock") Translucent Optical Window Frame.
+ * Pure visual framing for readable content with a clean crystal header strip
+ * and zero fake controls or decorative pill clutter.
  */
 const WinWindow = ({
   id,
   title,
   icon,
   children,
-  isActive,
-  onFocus,
-  zIndex = 10,
   className = "",
   revealDelay = 0,
-  isMinimized = false,
-  onMinimize,
-  onRestore,
 }) => {
-  const revealRef = useScrollReveal({ threshold: 0.06 });
-  const { language } = useLanguage();
-  const bodyId = `${id}-body`;
-  const label = isMinimized
-    ? language === "th" ? `ขยาย ${title}` : `Restore ${title}`
-    : language === "th" ? `ย่อ ${title}` : `Minimize ${title}`;
-
   return (
-    <div
-      ref={revealRef}
-      className={`win-window win-scroll-reveal ${isMinimized ? "is-minimized" : ""} ${className}`}
-      style={{ zIndex, transitionDelay: `${revealDelay}ms` }}
-      onMouseDown={() => onFocus?.(id)}
+    <motion.section
       id={id}
+      className={`win-window aero-reading-window ${className}`}
+      initial={{ opacity: 0, y: 10 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{
+        duration: 0.32,
+        delay: revealDelay / 1000,
+        ease: [0.16, 1, 0.3, 1],
+      }}
     >
-      {/* Title Bar */}
       <div className="win-titlebar">
         <div className="win-titlebar-left">
           {icon && (
-            <span className="win-titlebar-icon">
+            <span className="win-titlebar-icon" aria-hidden="true">
               {React.isValidElement(icon)
                 ? icon
                 : typeof icon === "function"
-                ? React.createElement(icon, { size: 14 })
+                ? React.createElement(icon, { size: 15 })
                 : icon}
             </span>
           )}
           <h2 className="win-titlebar-text">{title}</h2>
         </div>
-        {onMinimize && (
-          <div className="win-titlebar-controls">
-            <button
-              type="button"
-              className="win-ctrl-btn"
-              onMouseDown={(e) => e.stopPropagation()}
-              onClick={() => (isMinimized ? onRestore(id) : onMinimize(id))}
-              aria-expanded={!isMinimized}
-              aria-controls={bodyId}
-              aria-label={label}
-              title={label}
-            >
-              {isMinimized ? <Square size={9} strokeWidth={2.5} /> : <Minus size={11} strokeWidth={3} />}
-            </button>
-          </div>
-        )}
       </div>
 
-      {/* Window Body */}
-      <div className="win-body" id={bodyId} hidden={isMinimized}>
-        {children}
-      </div>
-    </div>
+      <div className="win-body">{children}</div>
+    </motion.section>
   );
 };
 
