@@ -1,30 +1,28 @@
-import React, { useEffect } from "react";
-import { useLanguage } from "../context/LanguageContext";
+import React, { useEffect, useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import {
-  User,
-  Cpu,
-  Briefcase,
-  GraduationCap,
-  FolderGit2,
   Github,
   Linkedin,
-  Mail,
-  LogOut,
+  Copy,
+  Check,
   ArrowUp,
+  X,
+  ExternalLink,
 } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
+import { PORTFOLIO_SECTIONS } from "../data/sections";
 
-const MENU_ITEMS = [
-  { id: "about", icon: User, label: "About Me", labelTh: "เกี่ยวกับฉัน" },
-  { id: "skills", icon: Cpu, label: "Skills", labelTh: "ทักษะ" },
-  { id: "experience", icon: Briefcase, label: "Experience", labelTh: "ประสบการณ์" },
-  { id: "education", icon: GraduationCap, label: "Education", labelTh: "การศึกษา" },
-  { id: "projects", icon: FolderGit2, label: "Featured Projects", labelTh: "ผลงานเด่น" },
-  { id: "repos", icon: Github, label: "GitHub Repos", labelTh: "GitHub Repos" },
-  { id: "contact", icon: Mail, label: "Contact", labelTh: "ติดต่อ" },
-];
-
-const StartMenu = ({ isOpen, onClose, onOpenWindow, profileImage, profileName }) => {
-  const { language } = useLanguage();
+const StartMenu = ({
+  isOpen,
+  onClose,
+  onNavigate,
+  profileImage,
+  profileName,
+  email,
+}) => {
+  const { language, strings } = useLanguage();
+  const [copied, setCopied] = useState(false);
+  const tMenu = strings.startMenu || {};
 
   useEffect(() => {
     if (!isOpen) return;
@@ -37,102 +35,162 @@ const StartMenu = ({ isOpen, onClose, onOpenWindow, profileImage, profileName })
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isOpen, onClose]);
 
-  const handleItemClick = (id) => {
-    onOpenWindow?.(id);
-    onClose?.();
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
+  const handleCopyEmail = async () => {
+    if (!email) return;
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2200);
+    } catch {
+      // Clipboard API fallback ignored cleanly
     }
   };
 
-  if (!isOpen) return null;
-
   return (
-    <>
-      {/* Backdrop */}
-      <div className="start-menu-backdrop start-menu-backdrop-enter" onClick={onClose} />
+    <AnimatePresence>
+      {isOpen && (
+        <>
+          <motion.div
+            key="start-backdrop"
+            className="start-menu-backdrop"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.16 }}
+            onClick={onClose}
+            aria-hidden="true"
+          />
 
-      {/* Start Menu Panel */}
-      <div className="start-menu start-menu-enter">
-            {/* User Banner */}
+          <motion.div
+            key="start-sheet"
+            id="start-command-sheet"
+            role="dialog"
+            aria-label={language === "th" ? "เมนูคำสั่งด่วน" : "Command Menu"}
+            className="start-menu liquid-glass-sheet"
+            initial={{ opacity: 0, y: -10, scale: 0.95 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -8, scale: 0.96 }}
+            transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+          >
+            {/* Aero Glass User Header */}
             <div className="start-menu-user">
               {profileImage && (
                 <img
                   src={profileImage}
-                  alt={profileName || "User"}
+                  alt={profileName || "Supawich"}
                   className="start-menu-avatar"
                   width="40"
                   height="40"
                 />
               )}
-              <span className="start-menu-username">{profileName || "User"}</span>
+              <div className="start-menu-user-info">
+                <span className="start-menu-username">
+                  {profileName || "Supawich"}
+                </span>
+                <span className="start-menu-role">
+                  {strings.hero?.title || "Frontend Developer & IT Support"}
+                </span>
+              </div>
+              <button
+                type="button"
+                className="start-menu-close-btn"
+                onClick={onClose}
+                aria-label={tMenu.close || "Close"}
+              >
+                <X size={15} />
+              </button>
             </div>
 
-            {/* Menu Items */}
+            {/* Command Sheet Body */}
             <div className="start-menu-body">
               <div className="start-menu-left">
-                {MENU_ITEMS.map((item) => {
+                <span className="start-menu-section-label">
+                  {tMenu.sectionsTitle || (language === "th" ? "ไปยังส่วนต่างๆ" : "Sections")}
+                </span>
+                {PORTFOLIO_SECTIONS.map((item) => {
                   const Icon = item.icon;
                   return (
                     <button
                       key={item.id}
+                      type="button"
                       className="start-menu-item"
-                      onClick={() => handleItemClick(item.id)}
+                      onClick={() => onNavigate?.(item.id)}
                     >
-                      <Icon size={18} />
-                      <span>{language === "th" ? item.labelTh : item.label}</span>
+                      <Icon size={16} aria-hidden="true" />
+                      <span>
+                        {language === "th" ? item.fullLabelTh : item.fullLabel}
+                      </span>
                     </button>
                   );
                 })}
               </div>
 
               <div className="start-menu-right">
+                <span className="start-menu-section-label">
+                  {tMenu.quickActions || (language === "th" ? "ทางลัดด่วน" : "Quick Actions")}
+                </span>
+
+                {email && (
+                  <button
+                    type="button"
+                    className={`start-menu-copy-btn ${copied ? "is-copied" : ""}`}
+                    onClick={handleCopyEmail}
+                  >
+                    {copied ? <Check size={15} /> : <Copy size={15} />}
+                    <span>
+                      {copied
+                        ? tMenu.copied || "Copied!"
+                        : tMenu.copyEmail || "Copy Email"}
+                    </span>
+                  </button>
+                )}
+
                 <a
                   href="https://github.com/RIXZY-Connecting"
                   target="_blank"
                   rel="noreferrer noopener"
                   className="start-menu-item start-menu-link"
+                  onClick={onClose}
                 >
-                  <Github size={16} />
+                  <Github size={15} aria-hidden="true" />
                   <span>GitHub</span>
+                  <ExternalLink size={12} className="start-menu-ext" aria-hidden="true" />
                 </a>
+
                 <a
                   href="https://www.linkedin.com/in/supawich-contact/"
                   target="_blank"
                   rel="noreferrer noopener"
                   className="start-menu-item start-menu-link"
+                  onClick={onClose}
                 >
-                  <Linkedin size={16} />
+                  <Linkedin size={15} aria-hidden="true" />
                   <span>LinkedIn</span>
+                  <ExternalLink size={12} className="start-menu-ext" aria-hidden="true" />
                 </a>
               </div>
             </div>
 
-            {/* Footer / Shutdown */}
+            {/* Footer */}
             <div className="start-menu-footer">
               <button
-                className="start-menu-shutdown"
+                type="button"
+                className="start-menu-action"
                 onClick={() => {
                   onClose?.();
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
               >
-                <ArrowUp size={14} />
-                <span>{language === "th" ? "กลับด้านบน" : "Back to Top"}</span>
+                <ArrowUp size={14} aria-hidden="true" />
+                <span>
+                  {tMenu.backToTop || (language === "th" ? "กลับด้านบน" : "Back to Top")}
+                </span>
               </button>
-              <button
-                className="start-menu-shutdown start-menu-logoff"
-                onClick={() => {
-                  onClose?.();
-                }}
-              >
-                <LogOut size={14} />
-                <span>{language === "th" ? "ปิดเมนู" : "Log Off"}</span>
-              </button>
-        </div>
-      </div>
-    </>
+            </div>
+          </motion.div>
+        </>
+      )}
+    </AnimatePresence>
   );
 };
 

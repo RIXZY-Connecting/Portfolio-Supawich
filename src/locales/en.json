@@ -1,14 +1,24 @@
 {
   "nav": {
-    "about": "About",
-    "skills": "Skills",
+    "projects": "Projects",
     "experience": "Experience",
+    "skills": "Skills",
+    "about": "About",
     "education": "Education",
-    "projects": "Featured Projects",
+    "repos": "Repos",
     "contact": "Contact",
     "resume": "Resume"
   },
+  "startMenu": {
+    "sectionsTitle": "Sections",
+    "quickActions": "Quick Actions",
+    "copyEmail": "Copy Email",
+    "copied": "Email Copied!",
+    "backToTop": "Back to Top",
+    "close": "Close"
+  },
   "hero": {
+    "welcomeTitle": "Welcome — Supawich's Portfolio",
     "title": "Frontend Developer & IT Support",
     "bio": "Frontend developer with 1 year and 10 months of production Cloud ERP experience. Builds web and mobile apps with React, Next.js, and TypeScript, backed by hands-on IT support and basic server administration.",
     "downloadCv": "Download CV",

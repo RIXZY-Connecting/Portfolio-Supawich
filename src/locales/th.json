@@ -1,14 +1,24 @@
 {
   "nav": {
-    "about": "เกี่ยวกับ",
-    "skills": "ทักษะ",
-    "experience": "ประสบการณ์",
-    "education": "การศึกษา",
     "projects": "ผลงานเด่น",
+    "experience": "ประสบการณ์",
+    "skills": "ทักษะ",
+    "about": "เกี่ยวกับ",
+    "education": "การศึกษา",
+    "repos": "GitHub",
     "contact": "ติดต่อ",
     "resume": "เรซูเม่"
   },
+  "startMenu": {
+    "sectionsTitle": "ไปยังส่วนต่างๆ",
+    "quickActions": "ทางลัดด่วน",
+    "copyEmail": "คัดลอกอีเมล",
+    "copied": "คัดลอกอีเมลแล้ว!",
+    "backToTop": "กลับด้านบน",
+    "close": "ปิดเมนู"
+  },
   "hero": {
+    "welcomeTitle": "ยินดีต้อนรับ — Supawich's Portfolio",
     "title": "Frontend Developer & IT Support",
     "bio": "Frontend Developer ประสบการณ์พัฒนาเว็บระบบ Cloud ERP 1 ปี 10 เดือน เชี่ยวชาญ React, Next.js และ TypeScript พร้อมพื้นฐาน IT Support และดูแลระบบเซิร์ฟเวอร์เบื้องต้น",
     "downloadCv": "ดาวน์โหลด CV",
